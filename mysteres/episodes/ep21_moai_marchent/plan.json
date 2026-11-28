@@ -1,0 +1,257 @@
+{
+ "sentences": [
+  {
+   "text": "Sur cette île, une légende affirme que des statues géantes ont traversé le paysage… en marchant.",
+   "shots": [
+    [
+     "hook_walk",
+     1.0
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "Nous sommes sur l'île de Pâques, Rapa Nui, à trois mille sept cents kilomètres des côtes du Chili.",
+   "shots": [
+    [
+     "island",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "RAPA NUI",
+     0.25
+    ],
+    [
+     "3 700 KM DU CHILI",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Près de mille moaï y ont été sculptés, entre 1250 et 1500 environ.",
+   "shots": [
+    [
+     "count1000",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "≈ 1 000 MOAÏ",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Le plus grand jamais dressé, Paro, mesure près de dix mètres et pèse plus de soixante-dix tonnes.",
+   "shots": [
+    [
+     "paro",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "PARO : 9,8 M",
+     0.45
+    ],
+    [
+     "74 TONNES",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Taillés dans une carrière, ils trônent en moyenne à dix kilomètres de là. Alors comment les déplacer ?",
+   "shots": [
+    [
+     "quarry",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "≈ 10 KM",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Les Rapanui, eux, ont toujours eu la réponse : les statues ont marché.",
+   "shots": [
+    [
+     "legend",
+     1.0
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Animées, disent-ils, par le mana, une force transmise par les ancêtres.",
+   "shots": [
+    [
+     "mana",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "MANA",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Des archéologues ont pris la légende au mot.",
+   "shots": [
+    [
+     "replica",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Ils fabriquent une réplique de plus de quatre tonnes, et y attachent trois cordes.",
+   "shots": [
+    [
+     "ropes",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "4,4 TONNES",
+     0.5
+    ],
+    [
+     "3 CORDES",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Dix-huit personnes la font basculer de gauche à droite… et la statue avance.",
+   "shots": [
+    [
+     "rocking",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "18 PERSONNES",
+     0.25
+    ]
+   ],
+   "jeu": "intense"
+  },
+  {
+   "text": "Cent mètres en quarante minutes.",
+   "shots": [
+    [
+     "hundred",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "100 M EN 40 MIN",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Les indices étaient là : les moaï abandonnés sur les routes ont une base en D, et penchent en avant.",
+   "shots": [
+    [
+     "base_d",
+     0.5
+    ],
+    [
+     "lean",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "BASE EN D",
+     0.55
+    ],
+    [
+     "PENCHÉS DE 6 À 15°",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Les routes sont creusées en gouttière, larges de quatre mètres et demi.",
+   "shots": [
+    [
+     "road",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "4,5 M",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Les statues tombées en chemin sont face contre terre dans les descentes… et sur le dos dans les montées.",
+   "shots": [
+    [
+     "fallen",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Et aucune n'a d'orbites : les yeux n'étaient creusés qu'une fois arrivées.",
+   "shots": [
+    [
+     "eyes",
+     1.0
+    ]
+   ],
+   "jeu": "dramatic pause, low"
+  },
+  {
+   "text": "En 2025, une étude sur près de mille moaï renforce l'hypothèse. Mais certains chercheurs restent sceptiques.",
+   "shots": [
+    [
+     "study",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "2025",
+     0.1
+    ]
+   ]
+  },
+  {
+   "text": "Alors, la légende avait-elle raison depuis le début… et ces géants ont-ils vraiment marché ?",
+   "shots": [
+    [
+     "final",
+     1.0
+    ]
+   ],
+   "jeu": "slow, solemn"
+  }
+ ],
+ "sources": [
+  "C. P. Lipo, T. L. Hunt et al., « The Walking Moai Hypothesis: Archaeological Evidence, Experimental Validation, and Response to Critics », Journal of Archaeological Science (novembre 2025) ; communiqué Binghamton University (7 octobre 2025) — près de 1 000 moaï étudiés, bases en D, inclinaison vers l'avant de 5 à 15°, routes de 4,5 m de large à section concave, réplique de 4,35 t déplacée de 100 m en 40 min par 18 personnes",
+  "Live Science (2025) — 962 moaï, 62 « moaï des routes », inclinaison d'environ 6 à 15°, absence d'orbites chez tous les moaï des routes contre leur présence chez les moaï installés, plateformes à ~10 km en moyenne de la carrière, réplique de 4,4 t, 3 cordes ; scepticisme de Sue Hamilton (UCL)",
+  "E. Callaway, « Easter Island statues might have been walked », Nature News (2012) — réplique de 4,4 t, 18 personnes, trois cordes de chanvre, 100 m ; statues tombées sur le dos sur les routes montantes, face contre terre sur les routes descendantes",
+  "National Geographic, « Easter Island » (juillet 2012) — tradition orale : « les statues ont marché », animées par le mana transmis par les ancêtres",
+  "Guinness World Records, « Tallest standing moai » — Paro, 9,80 m, 74,39 t ; moaï sculptés entre 1250 et 1500",
+  "Live Science, « Easter Island (Rapa Nui) and its famous moai statues » (2024) — Chili à environ 3 700 km ; ~1 000 moaï"
+ ],
+ "legende": "Selon la légende de Rapa Nui, ces statues géantes ont marché jusqu'à leur place. Et la science commence à lui donner raison. 🗿\n\nSources : Journal of Archaeological Science (Lipo & Hunt, 2025), Nature (2012), National Geographic (2012), Guinness World Records.\n🎙️ Voix générée par IA.\n\n#noxscience #iledepaques #moai #archeologie #mystere"
+}
