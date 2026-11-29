@@ -392,10 +392,16 @@
       "fichier": "videos/ep56_harold_camping.mp4",
       "date": "2026-11-29",
       "media_id": "18106474034554104"
+    },
+    {
+      "numero": 57,
+      "sujet": "La Terre boule de neige (quand la glace recouvrait presque tout)",
+      "fichier": "videos/ep57_terre_boule_de_neige.mp4",
+      "date": "2026-11-29",
+      "media_id": "18121540849798038"
     }
   ],
   "banque_sujets": [
-    "La Terre boule de neige (quand la glace recouvrait presque tout)",
     "Mythe : le « Big One » qui détache la Californie du continent",
     "Le système solaire qui traverse un nuage interstellaire dense",
     "Le pic du phosphore (plus d'engrais, plus de nourriture ?)",
