@@ -1,0 +1,40 @@
+{
+ "sentences": [
+  {"text": "Cet anneau de feu est l'ombre d'un monstre six milliards et demi de fois plus lourd que notre Soleil.",
+   "shots": [["hook_ring", 1.0]], "callouts": [["6,5 MILLIARDS DE SOLEILS", 0.7]], "jeu": "slow, commanding, deep voice"},
+  {"text": "Le 10 avril 2019, plus de deux cents chercheurs dévoilent la toute première image d'un trou noir.",
+   "shots": [["reveal", 1.0]], "callouts": [["10 AVRIL 2019", 0.15], ["+ DE 200 CHERCHEURS", 0.5]]},
+  {"text": "Il dort au cœur de la galaxie M87, à cinquante-cinq millions d'années-lumière de nous.",
+   "shots": [["galaxy", 1.0]], "callouts": [["GALAXIE M87", 0.35], ["55 MILLIONS D'A.-L.", 0.8]]},
+  {"text": "Son horizon, la frontière d'où rien ne revient, mesure près de quarante milliards de kilomètres.",
+   "shots": [["horizon", 1.0]], "callouts": [["≈ 40 MILLIARDS DE KM", 0.75]]},
+  {"text": "Posé à la place du Soleil, il s'étendrait bien au-delà de l'orbite de Pluton.",
+   "shots": [["pluto", 1.0]], "callouts": [["AU-DELÀ DE PLUTON", 0.75]]},
+  {"text": "Et pourtant, vu d'ici, il est minuscule : comme une orange posée sur la Lune.",
+   "shots": [["orange", 1.0]], "callouts": [["UNE ORANGE SUR LA LUNE", 0.7]], "jeu": "lower, mysterious"},
+  {"text": "Aucun télescope n'est assez grand pour le voir.",
+   "shots": [["dish", 1.0]]},
+  {"text": "Alors, en avril 2017, huit radiotélescopes, de Hawaï au pôle Sud, observent ensemble, comme un seul œil de la taille de la Terre.",
+   "shots": [["globe", 1.0]], "callouts": [["AVRIL 2017", 0.1], ["8 RADIOTÉLESCOPES", 0.3], ["UN ŒIL GRAND COMME LA TERRE", 0.75]]},
+  {"text": "Des horloges atomiques datent chaque signal.",
+   "shots": [["clock", 1.0]], "callouts": [["HORLOGES ATOMIQUES", 0.4]]},
+  {"text": "Trop de données pour internet : des pétaoctets, envoyés sur des disques durs, par avion.",
+   "shots": [["drives", 1.0]], "callouts": [["PÉTAOCTETS", 0.45]]},
+  {"text": "Quatre équipes reconstruisent l'image séparément, avec des méthodes différentes.",
+   "shots": [["teams", 1.0]], "callouts": [["4 ÉQUIPES", 0.2]]},
+  {"text": "Toutes voient le même anneau.",
+   "shots": [["same_ring", 1.0]], "jeu": "dramatic pause, low"},
+  {"text": "Un an plus tard, l'anneau est toujours là, de la même taille. Mais sa partie la plus brillante a tourné d'environ trente degrés.",
+   "shots": [["ring_shift", 1.0]], "callouts": [["2018", 0.1], ["≈ 30°", 0.85]]},
+  {"text": "Un monstre de six milliards et demi de soleils, enfin visible… Mais ce qui se passe derrière cette ombre, aucune lumière ne pourra jamais nous le dire.",
+   "shots": [["final", 1.0]], "jeu": "slow, solemn"}
+ ],
+ "sources": [
+  "ESO, communiqué eso1907, « Astronomers Capture First Image of a Black Hole » (10 avril 2019) — M87 à 55 millions d'années-lumière, masse 6,5 milliards de fois celle du Soleil, 8 radiotélescopes formant un télescope virtuel de la taille de la Terre, longueur d'onde 1,3 mm, plus de 200 chercheurs, horloges atomiques (masers à hydrogène), données sur disques durs acheminés par avion vers les corrélateurs, résolution permettant de lire un journal à New York depuis un café à Paris, horizon d'un peu moins de 40 milliards de km",
+  "MIT News (10 avril 2019) et MIT School of Science, « Working together as a “virtual telescope” » — observations à partir du 5 avril 2017, environ un pétaoctet par télescope, disques envoyés à Haystack (MIT) et au MPIfR (Bonn), quatre équipes indépendantes de reconstruction d'image",
+  "NSF, « Astronomers capture first image of a black hole » (2019) — pétaoctets de données brutes combinés",
+  "National Geographic (10 avril 2019) — horizon s'étendant bien au-delà de l'orbite de Pluton ; comparaison de K. Bouman : photographier une orange sur la Lune ; quatre équipes, algorithmes différents ; disques durs expédiés physiquement",
+  "Max Planck Institute for Radio Astronomy, communiqué du 18 janvier 2024 ; EHT Collaboration, Astronomy & Astrophysics (2024) — observations de 2018 : anneau de même taille qu'en 2017, partie la plus brillante décalée d'environ 30°, cohérent avec la relativité générale"
+ ],
+ "legende": "Cet anneau de feu est l'ombre d'un trou noir 6,5 milliards de fois plus lourd que le Soleil. Et il a fallu un télescope grand comme la Terre pour le voir. 🕳️\n\nSources : ESO (2019), MIT (2019), NSF (2019), National Geographic (2019), Max Planck Institute for Radio Astronomy / Astronomy & Astrophysics (2024).\n🎙️ Voix générée par IA.\n\n#noxscience #trounoir #espace #astronomie #mystere"
+}
