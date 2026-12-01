@@ -420,10 +420,16 @@
       "fichier": "videos/ep60_pic_phosphore.mp4",
       "date": "2026-12-01",
       "media_id": "18146815132616878"
+    },
+    {
+      "numero": 61,
+      "sujet": "Les prions : des maladies presque impossibles à détruire",
+      "fichier": "videos/ep61_prions.mp4",
+      "date": "2026-12-01",
+      "media_id": "17982584937144835"
     }
   ],
   "banque_sujets": [
-    "Les prions : des maladies presque impossibles à détruire",
     "Le retour de la variole"
   ]
 }
