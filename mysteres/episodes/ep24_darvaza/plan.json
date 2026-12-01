@@ -1,0 +1,254 @@
+{
+ "sentences": [
+  {
+   "text": "Au milieu du désert, un trou de soixante-dix mètres crache des flammes depuis des décennies. Et personne ne sait qui l'a allumé.",
+   "shots": [
+    [
+     "hook_crater",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "70 MÈTRES DE LARGE",
+     0.35
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "Nous sommes au Turkménistan, dans le désert du Karakoum, à deux cent soixante kilomètres de la capitale.",
+   "shots": [
+    [
+     "map_desert",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "TURKMÉNISTAN",
+     0.12
+    ],
+    [
+     "DÉSERT DU KARAKOUM",
+     0.4
+    ],
+    [
+     "260 KM",
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "On l'appelle la porte de l'enfer.",
+   "shots": [
+    [
+     "gate",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "LA PORTE DE L'ENFER",
+     0.4
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Version officielle : en 1971, des ingénieurs soviétiques forent ici, et le sol s'effondre sous eux.",
+   "shots": [
+    [
+     "rig_collapse",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "1971",
+     0.2
+    ]
+   ]
+  },
+  {
+   "text": "Un gouffre de trente mètres de profondeur s'ouvre, et du gaz s'échappe.",
+   "shots": [
+    [
+     "pit_gas",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "30 M DE PROFONDEUR",
+     0.35
+    ]
+   ]
+  },
+  {
+   "text": "Ils y mettent le feu, en pensant qu'il brûlera quelques semaines.",
+   "shots": [
+    [
+     "ignite",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "QUELQUES SEMAINES",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Il brûle encore aujourd'hui.",
+   "shots": [
+    [
+     "burning",
+     1.0
+    ]
+   ],
+   "jeu": "dramatic pause, low"
+  },
+  {
+   "text": "Le problème : aucune archive ne confirme cette histoire.",
+   "shots": [
+    [
+     "archives",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "AUCUNE ARCHIVE",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Des géologues turkmènes affirment que l'effondrement date des années soixante, et le feu des années quatre-vingt.",
+   "shots": [
+    [
+     "timeline",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "ANNÉES 1960 ?",
+     0.5
+    ],
+    [
+     "ANNÉES 1980 ?",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "En novembre 2013, l'explorateur George Kourounis y descend, avec un harnais en Kevlar : un harnais ordinaire aurait fondu.",
+   "shots": [
+    [
+     "descent",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "NOVEMBRE 2013",
+     0.1
+    ],
+    [
+     "HARNAIS EN KEVLAR",
+     0.55
+    ]
+   ]
+  },
+  {
+   "text": "Il est le premier humain à poser le pied au fond du cratère.",
+   "shots": [
+    [
+     "first_step",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "PREMIER HUMAIN AU FOND",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Au fond, il prélève des bactéries qui prospèrent dans cette chaleur… et qu'on ne retrouve nulle part autour.",
+   "shots": [
+    [
+     "bacteria",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "DES BACTÉRIES",
+     0.35
+    ],
+    [
+     "ABSENTES AUTOUR",
+     0.85
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "En janvier 2022, le président turkmène ordonne d'éteindre le feu.",
+   "shots": [
+    [
+     "order",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "JANVIER 2022",
+     0.15
+    ]
+   ]
+  },
+  {
+   "text": "Des puits détournent désormais le gaz. En 2025, la compagnie nationale annonce des flammes presque divisées par trois.",
+   "shots": [
+    [
+     "wells",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "2025",
+     0.5
+    ],
+    [
+     "FEU ÷ 3",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "La porte de l'enfer est en train de se refermer… Mais qui l'a vraiment ouverte, et quand ? Ce secret pourrait s'éteindre avec elle.",
+   "shots": [
+    [
+     "final",
+     1.0
+    ]
+   ],
+   "jeu": "slow, solemn"
+  }
+ ],
+ "sources": [
+  "National Geographic, « Explorer Descends Into Turkmenistan's “Door to Hell” » (George Kourounis, 2014) — cratère de 69 m de large et 30 m de profondeur ; descente en novembre 2013 ; combinaison réfléchissante, appareil respiratoire, harnais en Kevlar car un harnais ordinaire fondrait ; bactéries vivant au fond, absentes du sol environnant ; géologues turkmènes : effondrement dans les années 1960, feu allumé seulement dans les années 1980 ; aucune archive",
+  "Live Science, « Gates of Hell: Turkmenistan's methane-fueled fire pit that has been burning since 1971 » — version de 1971 : forage soviétique, effondrement, gaz enflammé en pensant qu'il brûlerait quelques semaines ; environ 70 m de diamètre, 30 m de profondeur ; désert du Karakoum",
+  "Wikipedia / Guinness World Records — à environ 260 km au nord d'Achgabat ; Kourounis, premier à poser le pied au fond (2013)",
+  "AFP / PBS NewsHour (janvier 2022) — le président Gurbanguly Berdimuhamedow ordonne de trouver un moyen d'éteindre le feu",
+  "AFP / Dawn (2025) et RFE/RL (décembre 2025) — Irina Luryeva (Turkmengaz), juin 2025 : réduction des flammes « presque de trois fois » ; puits forés autour du cratère pour capter le gaz"
+ ],
+ "legende": "Un trou de 70 mètres crache des flammes en plein désert depuis des décennies… et personne ne sait vraiment qui l'a allumé. 🔥\n\nSources : National Geographic (2014), Live Science, AFP / PBS (2022), AFP (2025), RFE/RL (2025).\n🎙️ Voix générée par IA.\n\n#noxscience #turkmenistan #portedelenfer #mystere #science"
+}
