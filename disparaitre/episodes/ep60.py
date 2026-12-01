@@ -20,7 +20,7 @@ EPISODE = 60
 BOOM_SCENE = 8
 LEGENDE = """Épisode 60 : et si l'humanité tombait en panne… d'un caillou ? 🪨🌾
 
-Le phosphore est dans notre ADN, nos os, et dans tous les engrais. Selon l'institut géologique américain (USGS), il n'a aucun substitut en agriculture, et environ deux tiers des réserves connues de roche phosphatée sont au Maroc. Une étude de 2009 prédisait un pic de production vers 2030-2040… mais d'autres estimations parlent de plusieurs siècles de réserves.
+Le phosphore est dans notre ADN, nos os, et dans les engrais. Selon l'institut géologique américain (USGS), il n'a aucun substitut en agriculture, et environ deux tiers des réserves connues de roche phosphatée sont au Maroc. Une étude de 2009 prédisait un pic de production vers 2030-2040… mais d'autres estimations parlent de plusieurs siècles de réserves.
 
 On va tous disparaître… mais pas aujourd'hui.
 
