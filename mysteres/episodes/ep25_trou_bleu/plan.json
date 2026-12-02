@@ -1,0 +1,264 @@
+{
+ "sentences": [
+  {
+   "text": "Sous la mer des Caraïbes pendent des stalactites. Or, une stalactite ne peut naître qu'à l'air libre.",
+   "shots": [
+    [
+     "hook_stalactites",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "STALACTITES SOUS LA MER",
+     0.3
+    ],
+    [
+     "NÉES À L'AIR LIBRE",
+     0.85
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "Nous sommes au Belize, au cœur de l'atoll de Lighthouse Reef.",
+   "shots": [
+    [
+     "map_belize",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "BELIZE",
+     0.3
+    ],
+    [
+     "LIGHTHOUSE REEF",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Là, l'océan s'ouvre sur un cercle d'un bleu presque noir : le Grand Trou Bleu.",
+   "shots": [
+    [
+     "blue_circle",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "LE GRAND TROU BLEU",
+     0.85
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Trois cents mètres de large. Cent vingt-cinq mètres de fond.",
+   "shots": [
+    [
+     "dimensions",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "300 M DE LARGE",
+     0.2
+    ],
+    [
+     "125 M DE FOND",
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "Ce gouffre n'a pas été creusé par la mer. C'était une grotte, sur la terre ferme.",
+   "shots": [
+    [
+     "dry_cave",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "UNE GROTTE À L'AIR LIBRE",
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "Pendant les glaciations, la mer était bien plus basse, et la pluie sculptait le calcaire.",
+   "shots": [
+    [
+     "drip",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "ÈRE GLACIAIRE",
+     0.15
+    ]
+   ]
+  },
+  {
+   "text": "Certaines de ces stalactites ont commencé à se former il y a cent cinquante-trois mille ans.",
+   "shots": [
+    [
+     "dating",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "153 000 ANS",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Puis la glace a fondu et la mer l'a engloutie par paliers, laissant des corniches à vingt et un, quarante-neuf et quatre-vingt-onze mètres.",
+   "shots": [
+    [
+     "flooding",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "21 M",
+     0.72
+    ],
+    [
+     "49 M",
+     0.82
+    ],
+    [
+     "91 M",
+     0.93
+    ]
+   ]
+  },
+  {
+   "text": "Plus étrange : l'équipe de Cousteau a remonté des stalactites penchées d'environ cinq degrés. Comme si le sol avait basculé.",
+   "shots": [
+    [
+     "tilt",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "PENCHÉES DE 5°",
+     0.45
+    ],
+    [
+     "LE SOL A BASCULÉ ?",
+     0.9
+    ]
+   ],
+   "jeu": "intense, slower"
+  },
+  {
+   "text": "En 2018, deux sous-marins descendent au fond.",
+   "shots": [
+    [
+     "subs",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "2018",
+     0.1
+    ]
+   ]
+  },
+  {
+   "text": "Vers quatre-vingt-dix mètres : du sulfure d'hydrogène, un gaz toxique. En dessous, plus d'oxygène, plus de vie.",
+   "shots": [
+    [
+     "h2s",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "≈ 90 M",
+     0.12
+    ],
+    [
+     "SULFURE D'HYDROGÈNE",
+     0.45
+    ],
+    [
+     "ZÉRO OXYGÈNE",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Au fond, un cimetière de coquillages… et les corps de deux plongeurs disparus.",
+   "shots": [
+    [
+     "bottom",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "2 PLONGEURS DISPARUS",
+     0.8
+    ]
+   ],
+   "jeu": "dramatic pause, low"
+  },
+  {
+   "text": "En 2025, une carotte de trente mètres révèle cinq cent soixante-quatorze tempêtes en cinq mille sept cents ans. Et elles sont de plus en plus fréquentes.",
+   "shots": [
+    [
+     "core",
+     0.55
+    ],
+    [
+     "storms",
+     0.45
+    ]
+   ],
+   "callouts": [
+    [
+     "CAROTTE DE 30 M",
+     0.15
+    ],
+    [
+     "574 TEMPÊTES",
+     0.45
+    ],
+    [
+     "5 700 ANS",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Des stalactites nées à l'air libre, noyées dans le noir… Le Grand Trou Bleu n'a pas livré tous ses secrets.",
+   "shots": [
+    [
+     "final",
+     1.0
+    ]
+   ],
+   "jeu": "slow, solemn"
+  }
+ ],
+ "sources": [
+  "Wikipedia, « Great Blue Hole » (synthèse sourcée) — Lighthouse Reef, ≈ 70 km du continent ; ≈ 300 m de large, ≈ 125 m de fond ; grotte karstique formée lors des glaciations quaternaires, inondée par la remontée des mers ; stalactites datées de 153 000, 66 000, 60 000 et 15 000 ans ; expédition Cousteau (Calypso) : corniches à 21, 49 et 91 m, stalactites inclinées d'environ 5° ; expédition 2018 : couche de sulfure d'hydrogène vers 90 m, eau anoxique, corps de deux plongeurs disparus",
+  "Gischler et al., Journal of Sedimentary Research 87(12), 2017 (communiqué ScienceDaily / Université Goethe de Francfort) — stalactite rapportée par l'équipe de Cousteau, formée à l'air libre puis recouverte de couches marines après l'inondation de la grotte",
+  "IFLScience (2019) et Fox News (mars 2019) — expédition Aquatica du 27 novembre au 13 décembre 2018, deux sous-marins, Erika Bergman, Fabien Cousteau, Richard Branson ; sulfure d'hydrogène vers 90 m ; « cimetière » de coquillages vers 106 m",
+  "Science Advances, mars 2025 (communiqué Université Goethe de Francfort / EurekAlert) — carotte de 30 m, 574 tempêtes sur 5 700 ans, fréquence en hausse"
+ ],
+ "legende": "Des stalactites à des dizaines de mètres sous la mer… alors qu'elles ne peuvent naître qu'à l'air libre. Le secret du Grand Trou Bleu. 🌊\n\nSources : Journal of Sedimentary Research (2017), Science Advances (2025), IFLScience (2019), expédition Cousteau.\n🎙️ Voix générée par IA.\n\n#noxscience #grandtroubleu #belize #mystere #ocean"
+}
