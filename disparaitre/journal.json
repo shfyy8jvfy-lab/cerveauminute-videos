@@ -427,9 +427,14 @@
       "fichier": "videos/ep61_prions.mp4",
       "date": "2026-12-01",
       "media_id": "17982584937144835"
+    },
+    {
+      "numero": 62,
+      "sujet": "Le retour de la variole",
+      "fichier": "videos/ep62_variole.mp4",
+      "date": "2026-12-02",
+      "media_id": "18035808779682156"
     }
   ],
-  "banque_sujets": [
-    "Le retour de la variole"
-  ]
+  "banque_sujets": []
 }
