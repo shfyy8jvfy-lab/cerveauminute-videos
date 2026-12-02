@@ -434,7 +434,24 @@
       "fichier": "videos/ep62_variole.mp4",
       "date": "2026-12-02",
       "media_id": "18035808779682156"
+    },
+    {
+      "numero": 63,
+      "sujet": "Mythe : la station Mir qui devait tomber sur Paris (Paco Rabanne, Nostradamus, 1999)",
+      "fichier": "videos/ep63_mir_paris_1999.mp4",
+      "date": "2026-12-02",
+      "media_id": "18142668457640655"
     }
   ],
-  "banque_sujets": []
+  "banque_sujets": [
+    "Les éruptions limniques : le lac Nyos (1986) qui relâche un nuage de gaz",
+    "Mythe : la bombe d'antimatière du CERN",
+    "La maladie qui rase une culture (la banane Cavendish et le champignon TR4)",
+    "La sixième extinction de masse (la biodiversité qui s'effondre)",
+    "Mythe : le nouveau « petit âge glaciaire » causé par un minimum solaire",
+    "Les sols agricoles qui s'épuisent (érosion)",
+    "Mythe : un séisme assez fort pour casser la Terre en deux",
+    "La pénurie d'eau douce",
+    "Les microplastiques partout (jusque dans notre corps)"
+  ]
 }
