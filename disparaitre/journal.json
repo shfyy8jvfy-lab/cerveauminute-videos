@@ -448,10 +448,16 @@
       "fichier": "videos/ep64_lac_nyos.mp4",
       "date": "2026-12-03",
       "media_id": "17947631889383829"
+    },
+    {
+      "numero": 65,
+      "sujet": "Mythe : la bombe d'antimatière du CERN",
+      "fichier": "videos/ep65_bombe_antimatiere_cern.mp4",
+      "date": "2026-12-03",
+      "media_id": "18102989042657454"
     }
   ],
   "banque_sujets": [
-    "Mythe : la bombe d'antimatière du CERN",
     "La maladie qui rase une culture (la banane Cavendish et le champignon TR4)",
     "La sixième extinction de masse (la biodiversité qui s'effondre)",
     "Mythe : le nouveau « petit âge glaciaire » causé par un minimum solaire",
