@@ -1,0 +1,256 @@
+{
+ "sentences": [
+  {
+   "text": "En Californie, des pierres pesant jusqu'à trois cent vingt kilos se déplacent toutes seules. Pendant des décennies, personne ne les a vues bouger.",
+   "shots": [
+    [
+     "hook_stone",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "JUSQU'À 320 KG",
+     0.35
+    ],
+    [
+     "PERSONNE NE LES VOIT",
+     0.85
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "Vallée de la Mort, Racetrack Playa : un lac asséché, plat comme une table, long de près de cinq kilomètres.",
+   "shots": [
+    [
+     "map_playa",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "VALLÉE DE LA MORT",
+     0.1
+    ],
+    [
+     "RACETRACK PLAYA",
+     0.3
+    ],
+    [
+     "≈ 5 KM",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Sur sa boue craquelée, des centaines de pierres ont laissé de longs sillons.",
+   "shots": [
+    [
+     "trails",
+     1.0
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Certaines traces font des centaines de mètres. Elles tournent et se croisent.",
+   "shots": [
+    [
+     "tracks_cross",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "DES CENTAINES DE MÈTRES",
+     0.35
+    ]
+   ]
+  },
+  {
+   "text": "Depuis les années quarante, les géologues s'y cassent les dents. Des vents d'ouragan ? Impossible à prouver.",
+   "shots": [
+    [
+     "theories",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "DEPUIS LES ANNÉES 40",
+     0.15
+    ],
+    [
+     "VENTS D'OURAGAN ?",
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "En 1968, deux chercheurs baptisent trente pierres et les suivent sept ans. La plus petite, Nancy, parcourt deux cent soixante mètres.",
+   "shots": [
+    [
+     "named_stones",
+     0.55
+    ],
+    [
+     "nancy",
+     0.45
+    ]
+   ],
+   "callouts": [
+    [
+     "30 PIERRES",
+     0.3
+    ],
+    [
+     "7 ANS",
+     0.5
+    ],
+    [
+     "NANCY : 260 M",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Mais toujours aucun témoin.",
+   "shots": [
+    [
+     "no_witness",
+     1.0
+    ]
+   ],
+   "jeu": "dramatic pause, low"
+  },
+  {
+   "text": "En 2011, une équipe pose des balises GPS sur quinze pierres et s'attend à patienter jusqu'à dix ans.",
+   "shots": [
+    [
+     "gps",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "2011",
+     0.05
+    ],
+    [
+     "15 BALISES GPS",
+     0.45
+    ],
+    [
+     "JUSQU'À 10 ANS",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "En décembre 2013, la pluie forme une mare de quelques centimètres. La nuit, elle gèle.",
+   "shots": [
+    [
+     "pond",
+     0.6
+    ],
+    [
+     "freeze",
+     0.4
+    ]
+   ],
+   "callouts": [
+    [
+     "DÉCEMBRE 2013",
+     0.1
+    ],
+    [
+     "QUELQUES CM D'EAU",
+     0.55
+    ]
+   ]
+  },
+  {
+   "text": "Le vingt décembre, plus de soixante pierres se mettent en marche. En même temps.",
+   "shots": [
+    [
+     "march",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "20 DÉCEMBRE",
+     0.1
+    ],
+    [
+     "+ DE 60 PIERRES",
+     0.55
+    ]
+   ],
+   "jeu": "intense, slower"
+  },
+  {
+   "text": "Le secret, c'est la glace. Fine comme une vitre, elle se brise au soleil en immenses plaques.",
+   "shots": [
+    [
+     "ice_break",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "3 À 6 MM DE GLACE",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Une brise pousse les plaques, qui poussent les pierres, à quelques mètres par minute.",
+   "shots": [
+    [
+     "push",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "2 À 5 M / MIN",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Une pierre a ainsi parcouru deux cent vingt-quatre mètres en un hiver.",
+   "shots": [
+    [
+     "distance",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "224 M",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Mystère résolu ? Pas tout à fait. Les plus grosses, personne ne les a encore jamais vues bouger.",
+   "shots": [
+    [
+     "final",
+     1.0
+    ]
+   ],
+   "jeu": "slow, solemn"
+  }
+ ],
+ "sources": [
+  "Norris R. D. et al., « Sliding Rocks on Racetrack Playa, Death Valley National Park: First Observation of Rocks in Motion », PLoS ONE 9(8): e105948, 2014 — 15 pierres équipées de GPS ; mouvement documenté à partir de décembre 2013 ; le 20 décembre 2013, plus de 60 pierres bougent ; glace de 3 à 6 mm ; vents légers de 3 à 5 m/s ; vitesse 2 à 5 m/min ; pierre A5 : 224 m cumulés pendant l'hiver 2013-2014 ; mare d'environ 7 à 10 cm ; premier rapport scientifique 1948",
+  "National Park Service / Scripps Institution of Oceanography (UC San Diego), « Mystery Solved: sailing stones of Death Valley seen in action for the first time », 2014 — pierres jusqu'à 320 kg ; traces de centaines de mètres ; étudiées depuis les années 1940 ; anciens modèles avec des vents d'ouragan ; installation en hiver 2011 de 15 pierres GPS, d'une station météo et d'une caméra ; attente prévue de 5 à 10 ans ; pierres distantes de plusieurs terrains de football qui démarrent en même temps ; les plus grosses pierres jamais vues en mouvement",
+  "Live Science, « Racetrack Playa: the home of Death Valley's mysterious sailing stones » — lac asséché d'environ 4,8 km de long ; pierres jusqu'à 320 kg ; caméra en accéléré",
+  "Sharp R. P. & Carey D. L., Geological Society of America Bulletin, 1976 (via Wikipedia « Sailing stones ») — suivi à partir de mai 1968 de 30 pierres baptisées pendant sept ans ; la plus petite, Nancy, 260 m cumulés"
+ ],
+ "legende": "Des pierres jusqu'à 320 kilos qui se déplacent toutes seules dans le désert… et que personne n'avait jamais vues bouger. 🪨\n\nSources : PLoS ONE (Norris et al., 2014), National Park Service & Scripps / UC San Diego (2014), GSA Bulletin (Sharp & Carey, 1976), Live Science.\n🎙️ Voix générée par IA.\n\n#noxscience #valleedelamort #deathvalley #mystere #science"
+}
