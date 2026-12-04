@@ -1,0 +1,250 @@
+{
+ "sentences": [
+  {
+   "text": "Au large de la Grèce, sous quelques mètres d'eau, dort une ville entière. Elle a au moins cinq mille ans.",
+   "shots": [
+    [
+     "hook_city",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "3 À 4 M SOUS L'EAU",
+     0.3
+    ],
+    [
+     "5 000 ANS",
+     0.9
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "Pavlopetri, au sud du Péloponnèse : la plus ancienne ville engloutie connue au monde.",
+   "shots": [
+    [
+     "map_greece",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "PAVLOPETRI",
+     0.05
+    ],
+    [
+     "PÉLOPONNÈSE",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Un géologue signale ses murs dès 1904. Mais il faut attendre 1967 pour qu'un océanographe britannique la redécouvre.",
+   "shots": [
+    [
+     "walls_seen",
+     0.45
+    ],
+    [
+     "rediscover",
+     0.55
+    ]
+   ],
+   "callouts": [
+    [
+     "1904",
+     0.3
+    ],
+    [
+     "1967",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "L'année suivante, une équipe de Cambridge la cartographie, avec des tubas et des mètres ruban.",
+   "shots": [
+    [
+     "tape_survey",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "1968",
+     0.05
+    ],
+    [
+     "TUBAS + MÈTRES RUBAN",
+     0.75
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Elle relève au moins quinze bâtiments, des rues, et trente-sept tombes en coffre de pierre.",
+   "shots": [
+    [
+     "town_plan",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "15 BÂTIMENTS",
+     0.3
+    ],
+    [
+     "37 TOMBES",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Puis, plus rien. Pendant quarante ans, personne n'y retourne.",
+   "shots": [
+    [
+     "silence",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "40 ANS",
+     0.55
+    ]
+   ],
+   "jeu": "dramatic pause, low"
+  },
+  {
+   "text": "En 2009, les archéologues reviennent avec sonar et lasers : la première ville engloutie relevée en trois dimensions.",
+   "shots": [
+    [
+     "sonar_scan",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "2009",
+     0.05
+    ],
+    [
+     "SCAN EN 3D",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Et les poteries changent tout : la ville est habitée depuis au moins cinq mille ans. Douze siècles plus tôt qu'on ne le croyait.",
+   "shots": [
+    [
+     "pottery",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "5 000 ANS",
+     0.5
+    ],
+    [
+     "+ 1 200 ANS",
+     0.88
+    ]
+   ],
+   "jeu": "intense, slower"
+  },
+  {
+   "text": "Apparaissent une possible grande salle, un mégaron, et peut-être la première crypte à piliers de Grèce continentale.",
+   "shots": [
+    [
+     "megaron",
+     0.5
+    ],
+    [
+     "crypt",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "MÉGARON ?",
+     0.35
+    ],
+    [
+     "CRYPTE À PILIERS",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Le plan de la ville est presque complet : rues, maisons, tombes taillées dans la roche.",
+   "shots": [
+    [
+     "town_full",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Elle n'a jamais été réoccupée. Un instant du passé, figé sous la mer.",
+   "shots": [
+    [
+     "frozen",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "JAMAIS RÉOCCUPÉE",
+     0.3
+    ]
+   ]
+  },
+  {
+   "text": "Comment a-t-elle sombré ? Sans doute des séismes qui ont fait s'enfoncer le sol, et une mer qui monte lentement.",
+   "shots": [
+    [
+     "sink",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "SÉISMES ?",
+     0.45
+    ],
+    [
+     "LA MER MONTE",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Et la moitié seulement a été cartographiée. Le reste dort encore sous le sable.",
+   "shots": [
+    [
+     "final",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "MOITIÉ CARTOGRAPHIÉE",
+     0.3
+    ]
+   ],
+   "jeu": "slow, solemn"
+  }
+ ],
+ "sources": [
+  "University of Southampton, « Secrets of the world's oldest known submerged town », octobre 2009 — découverte en 1967 par Nic Flemming ; cartographie en 1968 par une équipe de Cambridge avec tubas et mètres ruban ; publication par la British School at Athens en 1969 ; aucun travail pendant environ 40 ans ; poteries du Néolithique final : occupation il y a au moins 5 000 ans, environ 1 200 ans plus tôt que prévu ; ville d'environ 100 000 m², dont la moitié environ cartographiée, en grande partie sous le sable ; laser et sonar à balayage ; montée de la mer et tectonique à l'étude",
+  "ScienceDaily / University of Nottingham, « World's oldest submerged town dates back 5,000 years », 16 octobre 2009 — au moins 15 bâtiments, cours, rues, deux tombes à chambre et au moins 37 tombes en coffre (1968) ; possible mégaron du Bronze ancien ; peut-être la première crypte à piliers de Grèce continentale ; plan de ville presque complet ; jamais réoccupée, « un moment figé du passé » (E. Spondylis)",
+  "University of Nottingham, The Pavlopetri Underwater Archaeology Project, project overview 2009-2013 — relevé numérique sous-marin 2009-2010, fouilles 2011-2013, avec l'Éphorie des antiquités sous-marines",
+  "Wikipedia, « Pavlopetri » — baie de Vatika, Laconie ; bâtiments à 3-4 m de profondeur ; murs signalés en 1904 par le géologue Fokion Negris ; première ville engloutie relevée numériquement en 3D ; submersion attribuée à des séismes et à la remontée du niveau marin",
+  "« Pavlopetri, an Underwater Bronze Age Town in Laconia », Annual of the British School at Athens 64, 1969"
+ ],
+ "legende": "Sous 3 à 4 mètres d'eau, en Grèce, dort une ville entière… vieille d'au moins 5 000 ans. Bienvenue à Pavlopetri. 🌊\n\nSources : University of Southampton & University of Nottingham (2009), Annual of the British School at Athens (1969), Éphorie des antiquités sous-marines de Grèce.\n🎙️ Voix générée par IA.\n\n#noxscience #pavlopetri #archeologie #mystere #grece"
+}
