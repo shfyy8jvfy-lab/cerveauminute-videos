@@ -21,7 +21,7 @@ EPISODE = 69
 BOOM_SCENE = 6
 LEGENDE = """Épisode 69 : les sols qui s'épuisent 🌱🟫
 
-Il faut jusqu'à 1 000 ans pour fabriquer 1 cm de sol… et une seule grosse pluie peut l'emporter (FAO). Un tiers des terres du monde sont déjà abîmées. Mais le fameux « il ne reste que 60 récoltes » est faux : couvrir les sols, faire des terrasses ou planter des arbres permet de les garder des siècles. Pile pour la Journée mondiale des sols, le 5 décembre.
+Il faut jusqu'à 1 000 ans pour fabriquer 1 cm de sol… et une seule grosse pluie peut l'emporter (FAO). Un tiers des terres du monde sont déjà abîmées. Mais le fameux « il ne reste que 60 récoltes » est faux : couvrir les sols, faire des terrasses ou planter des arbres les fait durer bien plus longtemps. Pile pour la Journée mondiale des sols, le 5 décembre.
 
 On va tous disparaître… mais pas aujourd'hui.
 

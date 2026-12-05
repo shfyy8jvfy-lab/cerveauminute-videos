@@ -476,10 +476,16 @@
       "fichier": "videos/ep68_mini_age_glaciaire_soleil.mp4",
       "date": "2026-12-05",
       "media_id": "18072229910789149"
+    },
+    {
+      "numero": 69,
+      "sujet": "Les sols agricoles qui s'épuisent (érosion)",
+      "fichier": "videos/ep69_sols_epuises.mp4",
+      "date": "2026-12-05",
+      "media_id": "18000527403049169"
     }
   ],
   "banque_sujets": [
-    "Les sols agricoles qui s'épuisent (érosion)",
     "Mythe : un séisme assez fort pour casser la Terre en deux",
     "La pénurie d'eau douce",
     "Les microplastiques partout (jusque dans notre corps)"
