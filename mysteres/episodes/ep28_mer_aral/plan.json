@@ -1,0 +1,273 @@
+{
+ "sentences": [
+  {
+   "text": "En plein désert, des bateaux de pêche rouillent sur le sable. La mer est à plus de cent cinquante kilomètres.",
+   "shots": [
+    [
+     "hook_ships",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "+ DE 150 KM DE LA MER",
+     0.8
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "Moynaq, en Ouzbékistan : un ancien port de la mer d'Aral, jadis le quatrième plus grand lac du monde.",
+   "shots": [
+    [
+     "map_aral",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "MOYNAQ",
+     0.05
+    ],
+    [
+     "4E LAC DU MONDE",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Soixante-huit mille kilomètres carrés d'eau. Plus de deux fois la Belgique.",
+   "shots": [
+    [
+     "sea_size",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "68 000 KM²",
+     0.2
+    ],
+    [
+     "> 2 × LA BELGIQUE",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "En 1958, la conserverie de Moynaq sort vingt et un millions de boîtes de poisson.",
+   "shots": [
+    [
+     "cannery",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "1958",
+     0.05
+    ],
+    [
+     "21 MILLIONS DE BOÎTES",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Mais dans les années 1960, l'Union soviétique détourne les deux fleuves de l'Aral pour irriguer du coton.",
+   "shots": [
+    [
+     "rivers_diverted",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "ANNÉES 1960",
+     0.2
+    ],
+    [
+     "COTON",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Alors l'eau recule. Le sel monte. Les poissons meurent.",
+   "shots": [
+    [
+     "water_recede",
+     0.5
+    ],
+    [
+     "fish_die",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "LE SEL MONTE",
+     0.6
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "En 1982, la pêche s'arrête. Sur vingt espèces propres à l'Aral, une seule survit.",
+   "shots": [
+    [
+     "fishing_stop",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "1982",
+     0.08
+    ],
+    [
+     "1 ESPÈCE SUR 20",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "L'usine fait alors venir son poisson en camion frigorifique, de la Baltique et du Pacifique. Elle ferme en 1990.",
+   "shots": [
+    [
+     "trucks",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "BALTIQUE + PACIFIQUE",
+     0.55
+    ],
+    [
+     "FERMETURE : 1990",
+     0.9
+    ]
+   ],
+   "jeu": "intense, slower"
+  },
+  {
+   "text": "Aujourd'hui, la mer a perdu environ quatre-vingt-dix pour cent de sa surface. En 2014, son bassin oriental disparaît.",
+   "shots": [
+    [
+     "shrink_2014",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "- 90 %",
+     0.35
+    ],
+    [
+     "2014",
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "À sa place, un nouveau désert : l'Aralkoum. Ses tempêtes soulèvent jusqu'à soixante-quinze millions de tonnes de sable et de sel par an.",
+   "shots": [
+    [
+     "dust_storm",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "ARALKOUM",
+     0.2
+    ],
+    [
+     "75 MILLIONS DE TONNES",
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "Sur une île de l'Aral, les Soviétiques testaient des armes biologiques. De l'anthrax y fut enterré.",
+   "shots": [
+    [
+     "island_lab",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "ARMES BIOLOGIQUES",
+     0.55
+    ],
+    [
+     "ANTHRAX",
+     0.9
+    ]
+   ],
+   "jeu": "dramatic pause, low"
+  },
+  {
+   "text": "En 2001, l'eau a tant reculé que l'île touche le continent.",
+   "shots": [
+    [
+     "island_join",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "2001",
+     0.08
+    ],
+    [
+     "ÎLE → PRESQU'ÎLE",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Au nord, un barrage achevé en 2005 a fait remonter l'eau. Les poissons sont revenus.",
+   "shots": [
+    [
+     "dam",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "2005",
+     0.35
+    ],
+    [
+     "LES POISSONS REVIENNENT",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Mais à Moynaq, les bateaux attendent toujours… une mer qui ne reviendra peut-être jamais.",
+   "shots": [
+    [
+     "final_ships",
+     1.0
+    ]
+   ],
+   "jeu": "slow, solemn"
+  }
+ ],
+ "sources": [
+  "ESA, « Fishing town Muynak is now 150 km from water », 2003 — conserveries qui employaient environ 2 000 personnes",
+  "Atlas Obscura, « Moynaq » — rivage à plus de 150 km ; « cimetière de bateaux » à l'entrée de la ville",
+  "UNCCD, « Witnessing an environmental catastrophe: reflections from the dried-up Aral Sea » — 68 000 km², quatrième plus grand lac du monde, environ 90 % de surface perdue depuis les années 1960",
+  "NASA Earth Observatory, « World of Change: Shrinking Aral Sea » — détournement soviétique de l'Amou-Daria et du Syr-Daria dans les années 1960 ; bassin oriental de l'Aral Sud totalement asséché en 2014 ; barrage de Kok-Aral achevé en 2005, remontée du niveau de l'Aral Nord et reprise de la pêche",
+  "Cabinet / University of Oxford, « The Moynaq Canned Fish combine » — 21 millions de boîtes en 1958 ; poisson acheminé en camions frigorifiques depuis la Baltique et le Pacifique ; fermeture en 1990",
+  "FAO, Fisheries Technical Paper (Aral Sea) — pêche totalement arrêtée en 1982 ; sur 20 espèces endémiques, une seule subsiste au milieu des années 1980 ; salinité de 10 à 35 g/L (1961-1991)",
+  "National Geographic, « A Soviet sea, killed by an obsession with 'white gold' » (archives 1990) — eau des fleuves pour le coton",
+  "UNCCD, « Sand and dust storms of Aralkum yearly carry out up to 75 million tons of sand, dust and salt » (2022) — Aralkoum ≈ 60 000 km²",
+  "Encyclopaedia Britannica, « Aral Sea : Environmental consequences » ; Wikipedia, « Vozrozhdeniya Island » — site soviétique d'essais d'armes biologiques (Aralsk-7), anthrax enterré, île rattachée au continent en 2001, décontamination en 2002"
+ ],
+ "legende": "Des bateaux de pêche échoués en plein désert… à plus de 150 km de la mer. Bienvenue à Moynaq, sur les rives disparues de la mer d'Aral. 🚢\n\nSources : NASA Earth Observatory, UNCCD (2022), FAO, ESA (2003), University of Oxford, Encyclopaedia Britannica.\n🎙️ Voix générée par IA.\n\n#noxscience #merdaral #ouzbekistan #mystere #environnement"
+}
