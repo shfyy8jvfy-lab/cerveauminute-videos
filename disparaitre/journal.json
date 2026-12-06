@@ -483,10 +483,16 @@
       "fichier": "videos/ep69_sols_epuises.mp4",
       "date": "2026-12-05",
       "media_id": "18000527403049169"
+    },
+    {
+      "numero": 70,
+      "sujet": "Mythe : un séisme assez fort pour casser la Terre en deux",
+      "fichier": "videos/ep70_seisme_terre_en_deux.mp4",
+      "date": "2026-12-06",
+      "media_id": "18134860504828358"
     }
   ],
   "banque_sujets": [
-    "Mythe : un séisme assez fort pour casser la Terre en deux",
     "La pénurie d'eau douce",
     "Les microplastiques partout (jusque dans notre corps)"
   ]
