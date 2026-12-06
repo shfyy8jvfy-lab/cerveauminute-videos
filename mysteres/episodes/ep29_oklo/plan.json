@@ -1,0 +1,245 @@
+{
+ "sentences": [
+  {
+   "text": "Il y a deux milliards d'années, sous l'Afrique, un réacteur nucléaire s'est allumé tout seul. Sans aucun humain.",
+   "shots": [
+    [
+     "hook_reactor",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "2 MILLIARDS D'ANNÉES",
+     0.2
+    ],
+    [
+     "AUCUN HUMAIN",
+     0.92
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "Mai 1972, usine de Pierrelatte, en France. Contrôle de routine sur de l'uranium de la mine d'Oklo, au Gabon.",
+   "shots": [
+    [
+     "pierrelatte",
+     0.55
+    ],
+    [
+     "map_gabon",
+     0.45
+    ]
+   ],
+   "callouts": [
+    [
+     "MAI 1972",
+     0.05
+    ],
+    [
+     "OKLO, GABON",
+     0.88
+    ]
+   ]
+  },
+  {
+   "text": "Partout, sur Terre comme sur la Lune, l'uranium contient zéro virgule sept cent vingt pour cent d'uranium deux cent trente-cinq.",
+   "shots": [
+    [
+     "earth_moon",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "U-235 : 0,720 %",
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "Celui d'Oklo n'en contient que zéro virgule sept cent dix-sept.",
+   "shots": [
+    [
+     "gauge_drop",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "OKLO : 0,717 %",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Un écart infime. Mais dans une partie de la mine, environ deux cents kilos d'uranium fissile ont disparu. De quoi fabriquer six bombes.",
+   "shots": [
+    [
+     "missing_mass",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "≈ 200 KG DISPARUS",
+     0.6
+    ],
+    [
+     "6 BOMBES",
+     0.95
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Un échantillon descend même à zéro virgule trois pour cent.",
+   "shots": [
+    [
+     "sample_core",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "0,296 %",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Et dans la roche, on trouve des produits de fission. La signature d'une réaction en chaîne.",
+   "shots": [
+    [
+     "fission_split",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "RÉACTION EN CHAÎNE",
+     0.85
+    ]
+   ],
+   "jeu": "intense, slower"
+  },
+  {
+   "text": "À l'époque, cette proportion atteignait environ trois pour cent. Presque le combustible de nos centrales.",
+   "shots": [
+    [
+     "enrich_past",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "≈ 3 % D'U-235",
+     0.55
+    ]
+   ]
+  },
+  {
+   "text": "L'eau souterraine ralentissait les neutrons. La chaleur la faisait bouillir, la réaction s'arrêtait. Puis l'eau revenait.",
+   "shots": [
+    [
+     "water_cycle",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "L'EAU = MODÉRATEUR",
+     0.2
+    ]
+   ]
+  },
+  {
+   "text": "Une demi-heure d'activité, au moins deux heures et demie de pause. Comme un geyser nucléaire.",
+   "shots": [
+    [
+     "geyser",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "30 MIN ON",
+     0.15
+    ],
+    [
+     "2 H 30 OFF",
+     0.55
+    ]
+   ]
+  },
+  {
+   "text": "Dix-sept zones de réaction, environ cent kilowatts, pendant des centaines de milliers d'années.",
+   "shots": [
+    [
+     "zones",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "17 RÉACTEURS",
+     0.15
+    ],
+    [
+     "≈ 100 KW",
+     0.45
+    ]
+   ]
+  },
+  {
+   "text": "Une partie de ses déchets radioactifs est restée piégée dans l'argile… deux milliards d'années.",
+   "shots": [
+    [
+     "waste_trapped",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "PIÉGÉS DANS L'ARGILE",
+     0.6
+    ]
+   ],
+   "jeu": "dramatic pause, low"
+  },
+  {
+   "text": "Aujourd'hui, les seize réacteurs d'Oklo ont disparu, exploités par la mine.",
+   "shots": [
+    [
+     "mine_out",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "16 RÉACTEURS DISPARUS",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Deux milliards d'années avant nous, la nature avait inventé le réacteur nucléaire. Et aucun autre n'a jamais été retrouvé… pour l'instant.",
+   "shots": [
+    [
+     "final_reactor",
+     1.0
+    ]
+   ],
+   "jeu": "slow, solemn"
+  }
+ ],
+ "sources": [
+  "Scientific American, « The Workings of an Ancient Nuclear Reactor » (A. Meshik, 2005) — mai 1972, 0,720 % sur Terre, la Lune et les météorites contre 0,717 % à Oklo ; ≈ 200 kg d'U-235 manquants, de quoi faire six bombes ; ≈ 3 % d'U-235 il y a deux milliards d'années ; eau modératrice, cycle 30 min / au moins 2 h 30 ; 16 zones à Oklo et Okélobondo ; puissance moyenne < 100 kW ; fonctionnement pendant des centaines de milliers d'années",
+  "AIEA, « Oklo — A Nuclear Reactor » (Bulletin) — détection à l'usine de diffusion gazeuse de Pierrelatte (0,7171 % contre 0,7202 %), échantillon à 0,296 %, produits de fission, présentation en septembre 1972",
+  "Meshik, Hohenberg & Pravdivtseva, Physical Review Letters 93, 182302 (2004) ; Washington University in St. Louis (2004) — xénon piégé, cycle de type geyser, ≈ 100 kW",
+  "Scientific American (blog invité), « Nature's Nuclear Reactors: The 2-Billion-Year-Old Natural Fission Reactors in Gabon » — 17 réacteurs (16 à Oklo, 1 à Bangombé), produits de fission confinés par l'argile et la matière carbonée, réacteurs d'Oklo entièrement exploités, aucun autre réacteur naturel découvert",
+  "AIEA Bulletin 59-2 (2018) — découverte annoncée par Francis Perrin, environ deux milliards d'années"
+ ],
+ "legende": "Il y a 2 milliards d'années, un réacteur nucléaire s'est allumé tout seul sous le Gabon. Sans aucun humain. ☢️\n\nSources : Scientific American (2005), Physical Review Letters (2004), AIEA, Washington University in St. Louis.\n🎙️ Voix générée par IA.\n\n#noxscience #oklo #nucleaire #mystere #science"
+}
