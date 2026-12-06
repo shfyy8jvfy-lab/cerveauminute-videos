@@ -490,10 +490,16 @@
       "fichier": "videos/ep70_seisme_terre_en_deux.mp4",
       "date": "2026-12-06",
       "media_id": "18134860504828358"
+    },
+    {
+      "numero": 71,
+      "sujet": "La pénurie d'eau douce",
+      "fichier": "videos/ep71_penurie_eau_douce.mp4",
+      "date": "2026-12-06",
+      "media_id": "17998936647051980"
     }
   ],
   "banque_sujets": [
-    "La pénurie d'eau douce",
     "Les microplastiques partout (jusque dans notre corps)"
   ]
 }
