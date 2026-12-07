@@ -497,9 +497,25 @@
       "fichier": "videos/ep71_penurie_eau_douce.mp4",
       "date": "2026-12-06",
       "media_id": "17998936647051980"
+    },
+    {
+      "numero": 72,
+      "sujet": "Les microplastiques partout (jusque dans notre corps)",
+      "fichier": "videos/ep72_microplastiques.mp4",
+      "date": "2026-12-07",
+      "media_id": "18132084601874183"
     }
   ],
   "banque_sujets": [
-    "Les microplastiques partout (jusque dans notre corps)"
+    "Mythe : la fin du monde du 6 juin 2006 (666)",
+    "La cyberattaque géante qui coupe l'électricité partout",
+    "La chute de l'astéroïde de Tcheliabinsk (2013) : et en plus gros ?",
+    "Mythe : le soleil noir et les trois jours de ténèbres",
+    "L'éruption du Krakatoa (1883) et le bruit le plus fort de l'histoire",
+    "La disparition des insectes",
+    "Mythe : la comète Elenin (2011)",
+    "Le champignon qui tue les amphibiens (chytride) : une extinction en direct",
+    "La fin du pétrole (et si on manquait d'énergie ?)",
+    "Mythe : le soleil qui s'éteint d'un coup"
   ]
 }
