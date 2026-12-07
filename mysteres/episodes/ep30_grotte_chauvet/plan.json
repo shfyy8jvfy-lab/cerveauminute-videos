@@ -1,0 +1,246 @@
+{
+ "sentences": [
+  {
+   "text": "Pendant plus de vingt mille ans, cette grotte est restée scellée. Et sur ses murs, des lions attendaient dans le noir.",
+   "shots": [
+    [
+     "hook_cave",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "20 000 ANS SCELLÉE",
+     0.25
+    ],
+    [
+     "DES LIONS",
+     0.85
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "Le dix-huit décembre 1994, en Ardèche, trois spéléologues, dont Jean-Marie Chauvet, se glissent dans une cavité inconnue.",
+   "shots": [
+    [
+     "cliff_entry",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "18 DÉCEMBRE 1994",
+     0.1
+    ],
+    [
+     "ARDÈCHE, FRANCE",
+     0.3
+    ]
+   ]
+  },
+  {
+   "text": "Sur les parois : près de mille dessins. Quatre cent vingt-cinq animaux. Quatorze espèces.",
+   "shots": [
+    [
+     "lamps_reveal",
+     0.4
+    ],
+    [
+     "count_grid",
+     0.6
+    ]
+   ],
+   "callouts": [
+    [
+     "≈ 1 000 DESSINS",
+     0.3
+    ],
+    [
+     "425 ANIMAUX",
+     0.62
+    ],
+    [
+     "14 ESPÈCES",
+     0.92
+    ]
+   ]
+  },
+  {
+   "text": "Des lions des cavernes, des rhinocéros laineux, des mammouths, des ours, une panthère, et même un hibou.",
+   "shots": [
+    [
+     "bestiary_cats",
+     0.34
+    ],
+    [
+     "bestiary_giants",
+     0.33
+    ],
+    [
+     "bestiary_more",
+     0.33
+    ]
+   ]
+  },
+  {
+   "text": "Deux cent cinquante-neuf datations au carbone quatorze livrent le verdict : les premiers artistes sont venus il y a environ trente-six mille ans.",
+   "shots": [
+    [
+     "carbon_dating",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "259 DATATIONS",
+     0.2
+    ],
+    [
+     "≈ 36 000 ANS",
+     0.92
+    ]
+   ],
+   "jeu": "intense, slower"
+  },
+  {
+   "text": "Dix-huit mille ans avant Lascaux.",
+   "shots": [
+    [
+     "timeline",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "+ 18 000 ANS",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Puis des éboulements ont scellé l'entrée. Le dernier, il y a environ vingt et un mille cinq cents ans.",
+   "shots": [
+    [
+     "rockfall",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "ENTRÉE SCELLÉE",
+     0.3
+    ],
+    [
+     "≈ 21 500 ANS",
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "Mais les humains n'étaient pas seuls : on y a retrouvé plus de cent quatre-vingt-dix crânes d'ours des cavernes.",
+   "shots": [
+    [
+     "bear_skulls",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "+ DE 190 CRÂNES",
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "Au centre d'une salle, l'un d'eux a été posé sur un bloc de pierre. Dessous, des fragments de charbon.",
+   "shots": [
+    [
+     "skull_wide",
+     0.5
+    ],
+    [
+     "skull_close",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "POSÉ SUR UN BLOC",
+     0.55
+    ],
+    [
+     "CHARBON",
+     0.9
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Plus loin, d'étranges signes rouges et blancs, en forme de jets.",
+   "shots": [
+    [
+     "spray_signs",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Selon une étude de 2016, ils pourraient montrer une éruption des volcans voisins. La plus ancienne image connue d'une éruption ?",
+   "shots": [
+    [
+     "volcano_close",
+     0.5
+    ],
+    [
+     "volcano_wide",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "PLOS ONE, 2016",
+     0.1
+    ],
+    [
+     "ÉRUPTION ?",
+     0.6
+    ]
+   ],
+   "jeu": "intense, slower"
+  },
+  {
+   "text": "Aujourd'hui encore, la grotte n'a jamais été ouverte au public.",
+   "shots": [
+    [
+     "sealed_gate",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "FERMÉE AU PUBLIC",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Vingt mille ans dans le noir. Des lions sur les murs. Et un crâne posé là… par qui, et pourquoi ?",
+   "shots": [
+    [
+     "final_cave",
+     1.0
+    ]
+   ],
+   "jeu": "slow, solemn"
+  }
+ ],
+ "sources": [
+  "Quiles et al., « A high-precision chronological model for the decorated Upper Paleolithic cave of Chauvet-Pont d'Arc », PNAS 113 (17), 2016 — 259 datations radiocarbone ; occupations humaines de 37 000 à 33 500 ans et de 31 000 à 28 000 ans ; ours des cavernes jusqu'à 33 000 ans ; éboulements datés au chlore 36, le dernier vers 21 500 ans",
+  "Ministère de la Culture, « Grotte Chauvet : retour sur la découverte du premier chef-d'œuvre de l'humanité » — découverte le 18 décembre 1994 par J.-M. Chauvet, É. Brunel et C. Hillaire ; près de 1 000 dessins dont 425 animaux, 14 espèces (lions, rhinocéros laineux, mammouths, ours, panthère, hibou) ; environ 36 000 ans, 18 000 ans de plus que Lascaux ; jamais ouverte au public ; UNESCO 2014",
+  "Ministère de la Culture, archeologie.culture.gouv.fr/chauvet, « Le bloc au crâne » — crâne d'un jeune ours des cavernes posé sur un bloc au centre de la salle, fragments de charbon dessous",
+  "Archaeology (Archaeological Institute of America), « A Chauvet Primer » — plus de 190 crânes d'ours des cavernes",
+  "Nomade et al., « A 36,000-Year-Old Volcanic Eruption Depicted in the Chauvet-Pont d'Arc Cave? », PLOS ONE, 2016 ; Smithsonian Magazine (2016) — signes rouges et blancs en forme de jets, volcans du Bas-Vivarais à environ 35 km (22 miles)"
+ ],
+ "legende": "Pendant plus de 20 000 ans, cette grotte est restée scellée. Sur ses murs : des lions peints il y a 36 000 ans. 🦁\n\nSources : PNAS (2016), PLOS ONE (2016), Ministère de la Culture, Archaeology Magazine.\n🎙️ Voix générée par IA.\n\n#noxscience #grottechauvet #prehistoire #mystere #archeologie"
+}
