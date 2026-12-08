@@ -1,0 +1,238 @@
+{
+ "sentences": [
+  {
+   "text": "En 1997, des micros cachés au fond du Pacifique enregistrent un son si puissant qu'aucun animal connu ne pourrait le produire.",
+   "shots": [
+    [
+     "hook_ocean",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "1997",
+     0.05
+    ],
+    [
+     "AUCUN ANIMAL CONNU",
+     0.85
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "Ce sont les hydrophones de la NOAA, l'agence océanique américaine.",
+   "shots": [
+    [
+     "hydrophone_net",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "HYDROPHONES NOAA",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Ils complètent un réseau de la marine, conçu pendant la guerre froide pour traquer les sous-marins soviétiques.",
+   "shots": [
+    [
+     "sub_sonar",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "GUERRE FROIDE",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Le son dure environ une minute. Et sa fréquence monte, comme un cri qui s'élève.",
+   "shots": [
+    [
+     "spectro",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "≈ 1 MINUTE",
+     0.3
+    ],
+    [
+     "FRÉQUENCE QUI MONTE",
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "Accéléré seize fois pour notre oreille, il donne ce nom étrange : le Bloop.",
+   "shots": [
+    [
+     "speedup",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "× 16",
+     0.2
+    ],
+    [
+     "« BLOOP »",
+     0.92
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Il est capté par des capteurs distants de plus de cinq mille kilomètres.",
+   "shots": [
+    [
+     "globe_arc",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "+ DE 5 000 KM",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Le chant d'une baleine bleue porte à environ mille six cents kilomètres. Le Bloop, au moins trois fois plus loin.",
+   "shots": [
+    [
+     "whale_rings",
+     0.55
+    ],
+    [
+     "bloop_rings",
+     0.45
+    ]
+   ],
+   "callouts": [
+    [
+     "BALEINE ≈ 1 600 KM",
+     0.3
+    ],
+    [
+     "× 3",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Sa source se trouve dans le Pacifique Sud, très loin à l'ouest de la pointe de l'Amérique du Sud.",
+   "shots": [
+    [
+     "source_map",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "PACIFIQUE SUD",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "À environ mille six cents kilomètres du lieu où Lovecraft avait englouti R'lyeh, la cité imaginaire du monstre Cthulhu.",
+   "shots": [
+    [
+     "sunken_city",
+     0.5
+    ],
+    [
+     "sunken_close",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "LOVECRAFT, 1928",
+     0.3
+    ],
+    [
+     "≈ 1 600 KM",
+     0.12
+    ]
+   ],
+   "jeu": "intense, slower"
+  },
+  {
+   "text": "Un calmar géant ? Une créature inconnue ? Les rumeurs s'emballent.",
+   "shots": [
+    [
+     "squid",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "CRÉATURE INCONNUE ?",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Mais la NOAA compare le Bloop aux sons enregistrés près de l'Antarctique.",
+   "shots": [
+    [
+     "antarctic",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "ANTARCTIQUE",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Verdict : un séisme de glace. Un iceberg géant qui se fissure, puis se brise en se détachant d'un glacier.",
+   "shots": [
+    [
+     "icequake",
+     0.5
+    ],
+    [
+     "ice_split",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "SÉISME DE GLACE",
+     0.2
+    ]
+   ],
+   "jeu": "dramatic pause, low"
+  },
+  {
+   "text": "Un son plus puissant que n'importe quel animal… né de la glace qui craque. Et là-dessous, d'autres sons attendent encore leur explication.",
+   "shots": [
+    [
+     "final_deep",
+     1.0
+    ]
+   ],
+   "jeu": "slow, solemn"
+  }
+ ],
+ "sources": [
+  "NOAA Ocean Service, « What is the Bloop? » — son enregistré en 1997 par des hydrophones à plus de 3 219 km (2 000 milles) d'écart à travers le Pacifique ; c'était un séisme de glace : un iceberg qui se fissure et se détache d'un glacier antarctique",
+  "NOAA PMEL Acoustics Program, « Icequakes (Bloop) » — enregistré à l'été 1997, détecté à plus de 5 000 km, accéléré 16 fois ; sons compatibles avec des séismes de glace de grands icebergs, source probable entre le détroit de Bransfield et la mer de Ross",
+  "Wikipedia, « Bloop » — réseau d'hydrophones autonomes du Pacifique équatorial de la NOAA PMEL, complément du SOSUS de l'US Navy conçu pour détecter les sous-marins soviétiques ; source vers 50°S 100°W ; fréquence montante pendant environ une minute ; New Scientist (2002), WIRED (2012)",
+  "Popular Science (2026), « The sea monster goes 'bloop'—or does it? » — capteurs à plus de 3 000 milles ; un chant de baleine bleue porte à environ 1 000 milles, le Bloop plus de trois fois plus loin ; hypothèse du calmar géant (CNN, 2002)",
+  "Gizmodo/io9, « Meet the Bloop » — origine à environ 1 500 milles à l'ouest du sud du Chili, à environ mille milles du lieu de R'lyeh donné par Lovecraft dans The Call of Cthulhu (1928) ; d'autres sons (Julia, Train) restent d'origine inconnue"
+ ],
+ "legende": "En 1997, le fond du Pacifique a enregistré un son plus puissant que n'importe quel animal connu. Son nom : le Bloop. 🌊\n\nSources : NOAA Ocean Service, NOAA PMEL, Popular Science (2026), New Scientist (2002).\n🎙️ Voix générée par IA.\n\n#noxscience #bloop #ocean #mystere #science"
+}
