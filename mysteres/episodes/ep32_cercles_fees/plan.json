@@ -1,0 +1,229 @@
+{
+ "sentences": [
+  {
+   "text": "Dans le désert du Namib, des millions de cercles presque parfaits sont gravés dans l'herbe. Et personne ne s'accorde sur ce qui les trace.",
+   "shots": [
+    [
+     "hook_namib",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "DÉSERT DU NAMIB",
+     0.1
+    ],
+    [
+     "DES MILLIONS",
+     0.35
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "On les appelle les cercles de fées. Ils s'étirent du sud de l'Angola jusqu'au nord de l'Afrique du Sud.",
+   "shots": [
+    [
+     "namib_map",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "CERCLES DE FÉES",
+     0.2
+    ],
+    [
+     "ANGOLA → AFR. DU SUD",
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "Chacun mesure de deux à douze mètres. Au centre : du sable nu. Autour : un anneau d'herbe.",
+   "shots": [
+    [
+     "circle_close",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "2 À 12 MÈTRES",
+     0.3
+    ]
+   ]
+  },
+  {
+   "text": "Vus du ciel, chaque cercle est entouré d'environ six voisins, comme les alvéoles d'une ruche.",
+   "shots": [
+    [
+     "hex_view",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "≈ 6 VOISINS",
+     0.55
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Et ces cercles vivent : ils naissent, grandissent, puis s'effacent. En moyenne au bout de quarante et un ans.",
+   "shots": [
+    [
+     "lifecycle",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "≈ 41 ANS",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Pour certains Himbas, ce sont les empreintes du dieu Mukuru.",
+   "shots": [
+    [
+     "footprints",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "EMPREINTES DE MUKURU",
+     0.6
+    ]
+   ],
+   "jeu": "slow, solemn"
+  },
+  {
+   "text": "En 2013, un biologiste accuse un coupable minuscule : un termite des sables, présent sur tous les sites.",
+   "shots": [
+    [
+     "termite",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "2013",
+     0.05
+    ],
+    [
+     "TERMITE DES SABLES",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Mais en 2022, une autre équipe enfouit des capteurs d'humidité dans le sol.",
+   "shots": [
+    [
+     "sensors",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "2022",
+     0.1
+    ],
+    [
+     "CAPTEURS D'HUMIDITÉ",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Dix jours après la pluie, l'herbe meurt à l'intérieur des cercles. Et aucune trace de termites sur ses racines.",
+   "shots": [
+    [
+     "grass_die",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "10 JOURS",
+     0.1
+    ],
+    [
+     "AUCUN TERMITE",
+     0.85
+    ]
+   ],
+   "jeu": "dramatic pause, low"
+  },
+  {
+   "text": "Selon eux, les herbes du bord aspirent l'eau du centre. Le désert s'organise seul, comme les motifs imaginés par Alan Turing.",
+   "shots": [
+    [
+     "water_pull",
+     0.5
+    ],
+    [
+     "turing",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "AUTO-ORGANISATION",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Puis, en 2016, on en découvre en Australie. En 2023, une intelligence artificielle en repère dans deux cent soixante-trois sites, dans quinze pays.",
+   "shots": [
+    [
+     "australia",
+     0.45
+    ],
+    [
+     "globe_sites",
+     0.55
+    ]
+   ],
+   "callouts": [
+    [
+     "AUSTRALIE, 2016",
+     0.2
+    ],
+    [
+     "263 SITES",
+     0.8
+    ],
+    [
+     "15 PAYS",
+     0.95
+    ]
+   ],
+   "jeu": "intense"
+  },
+  {
+   "text": "Des millions de cercles, tracés sans aucune main. Termites ? Herbes ? Le désert n'a toujours pas livré son secret.",
+   "shots": [
+    [
+     "final_circles",
+     1.0
+    ]
+   ],
+   "jeu": "slow, solemn"
+  }
+ ],
+ "sources": [
+  "Tschinkel W. R., « The Life Cycle and Life Span of Namibian Fairy Circles », PLOS ONE (2012) — cercles de 2 à 12 m de diamètre, du sud de l'Angola au nord de l'Afrique du Sud ; durée de vie moyenne ≈ 41 ans, petits ≈ 24 ans, grands 43 à 75 ans",
+  "Juergens N., « The Biological Underpinnings of Namib Desert Fairy Circles », Science (2013) ; National Geographic (2013) — le termite des sables Psammotermes allocerus, seul animal présent sur tous les sites",
+  "Getzin S. et al., Perspectives in Plant Ecology, Evolution and Systematics (2022) ; communiqué de l'Université de Göttingen — capteurs d'humidité du sol ; l'herbe meurt dans les cercles ≈ 10 jours après la pluie, aucun signe de termites mangeant les racines ; les herbes environnantes épuisent l'eau ; cercles à 80-140 km de la côte, par millions",
+  "Getzin S. et al., « Discovery of fairy circles in Australia supports self-organization theory », PNAS (2016) ; Science News (2016) — cercles près de Newman (Pilbara), chaque cercle entouré d'environ six autres",
+  "Guirado E. et al., « The global biogeography and environmental drivers of fairy circles », PNAS (2023) — 263 sites dans 15 pays sur 3 continents, repérés par IA sur images satellite",
+  "HowStuffWorks, « Namibia's fairy circles » — pour les Himbas, empreintes du dieu Mukuru ; motifs de Turing"
+ ],
+ "legende": "Dans le désert du Namib, des millions de cercles parfaits apparaissent dans l'herbe… et les scientifiques se disputent encore leur origine. 🌀\n\nSources : PLOS ONE (2012), Science (2013), PNAS (2016, 2023), Perspectives in Plant Ecology (2022).\n🎙️ Voix générée par IA.\n\n#noxscience #cerclesdefees #namibie #mystere #science"
+}
