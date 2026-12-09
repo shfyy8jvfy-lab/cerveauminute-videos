@@ -532,10 +532,16 @@
       "fichier": "videos/ep76_soleil_noir.mp4",
       "date": "2026-12-09",
       "media_id": "17895874587653601"
+    },
+    {
+      "numero": 77,
+      "sujet": "L'éruption du Krakatoa (1883) et le bruit le plus fort de l'histoire",
+      "fichier": "videos/ep77_krakatoa.mp4",
+      "date": "2026-12-09",
+      "media_id": "17963610462261019"
     }
   ],
   "banque_sujets": [
-    "L'éruption du Krakatoa (1883) et le bruit le plus fort de l'histoire",
     "La disparition des insectes",
     "Mythe : la comète Elenin (2011)",
     "Le champignon qui tue les amphibiens (chytride) : une extinction en direct",
