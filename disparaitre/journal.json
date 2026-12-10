@@ -539,10 +539,16 @@
       "fichier": "videos/ep77_krakatoa.mp4",
       "date": "2026-12-09",
       "media_id": "17963610462261019"
+    },
+    {
+      "numero": 78,
+      "sujet": "La disparition des insectes",
+      "fichier": "videos/ep78_insectes.mp4",
+      "date": "2026-12-10",
+      "media_id": "18102145955676468"
     }
   ],
   "banque_sujets": [
-    "La disparition des insectes",
     "Mythe : la comète Elenin (2011)",
     "Le champignon qui tue les amphibiens (chytride) : une extinction en direct",
     "La fin du pétrole (et si on manquait d'énergie ?)",
