@@ -546,10 +546,16 @@
       "fichier": "videos/ep78_insectes.mp4",
       "date": "2026-12-10",
       "media_id": "18102145955676468"
+    },
+    {
+      "numero": 79,
+      "sujet": "Mythe : la comète Elenin (2011)",
+      "fichier": "videos/ep79_comete_elenin.mp4",
+      "date": "2026-12-10",
+      "media_id": "17978605712948310"
     }
   ],
   "banque_sujets": [
-    "Mythe : la comète Elenin (2011)",
     "Le champignon qui tue les amphibiens (chytride) : une extinction en direct",
     "La fin du pétrole (et si on manquait d'énergie ?)",
     "Mythe : le soleil qui s'éteint d'un coup"
