@@ -1,0 +1,243 @@
+{
+ "sentences": [
+  {
+   "text": "En 1939, sous une colline anglaise, on découvre un navire de vingt-sept mètres. Problème : il n'en reste plus un seul morceau de bois.",
+   "shots": [
+    [
+     "hook_mound",
+     0.5
+    ],
+    [
+     "hook_ghost",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "27 MÈTRES",
+     0.4
+    ],
+    [
+     "PLUS AUCUN BOIS",
+     0.8
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "Nous sommes à Sutton Hoo, dans le Suffolk. La propriétaire, Edith Pretty, engage un fouilleur autodidacte, Basil Brown, pour ouvrir les tumulus de son domaine.",
+   "shots": [
+    [
+     "suffolk_map",
+     0.55
+    ],
+    [
+     "mounds_field",
+     0.45
+    ]
+   ],
+   "callouts": [
+    [
+     "SUTTON HOO",
+     0.05
+    ],
+    [
+     "SUFFOLK, ANGLETERRE",
+     0.3
+    ],
+    [
+     "BASIL BROWN",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Dans le sable, Brown tombe sur des rangées de rivets de fer, parfaitement alignés.",
+   "shots": [
+    [
+     "rivets",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "RIVETS DE FER",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Le bois a pourri depuis des siècles. Mais il a laissé son empreinte dans le sol, comme un moulage. Un navire fantôme.",
+   "shots": [
+    [
+     "ghost_imprint",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "UN NAVIRE FANTÔME",
+     0.8
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Il avait été traîné depuis la rivière Deben, sur environ un kilomètre et demi, jusqu'au sommet.",
+   "shots": [
+    [
+     "haul",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "RIVIÈRE DEBEN",
+     0.3
+    ],
+    [
+     "≈ 1,5 KM",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Au centre, une chambre funéraire : trente-sept pièces d'or venues de Gaule, et une boucle de ceinture de plus de quatre cents grammes d'or.",
+   "shots": [
+    [
+     "chamber",
+     0.4
+    ],
+    [
+     "coins",
+     0.3
+    ],
+    [
+     "buckle",
+     0.3
+    ]
+   ],
+   "callouts": [
+    [
+     "37 PIÈCES D'OR",
+     0.45
+    ],
+    [
+     "400 G D'OR",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Et un casque, écrasé par l'effondrement de la chambre, reconstitué deux fois, en 1946 puis en 1971.",
+   "shots": [
+    [
+     "helmet",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "1946",
+     0.7
+    ],
+    [
+     "1971",
+     0.88
+    ]
+   ]
+  },
+  {
+   "text": "Mais il manque l'essentiel. Aucun corps. Le sol acide l'a dissous, ne laissant qu'un vide en forme d'homme au milieu du trésor.",
+   "shots": [
+    [
+     "empty_body",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "AUCUN CORPS",
+     0.2
+    ],
+    [
+     "SOL ACIDE",
+     0.5
+    ]
+   ],
+   "jeu": "dramatic pause, low, intense"
+  },
+  {
+   "text": "Les pièces datent la tombe du début du septième siècle. Le suspect numéro un : Raedwald, roi des Angles de l'Est, mort vers 624.",
+   "shots": [
+    [
+     "crown",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "DÉBUT DU VIIᵉ SIÈCLE",
+     0.15
+    ],
+    [
+     "RAEDWALD ?",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Quelques semaines après les fouilles, la guerre éclate. Le trésor est caché sous Londres, dans des tunnels ferroviaires.",
+   "shots": [
+    [
+     "london_tunnel",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "SEPTEMBRE 1939",
+     0.35
+    ]
+   ]
+  },
+  {
+   "text": "Aujourd'hui, des bénévoles reconstruisent le navire, taillé pour quarante rameurs. Mise à l'eau prévue en 2027.",
+   "shots": [
+    [
+     "replica",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "40 RAMEURS",
+     0.5
+    ],
+    [
+     "2027",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Un navire sans bois. Une tombe sans corps. Et un roi qui n'a jamais dit son nom.",
+   "shots": [
+    [
+     "final_ship",
+     1.0
+    ]
+   ],
+   "jeu": "slow, solemn, deep"
+  }
+ ],
+ "sources": [
+  "British Museum, « The Sutton Hoo ship-burial » — navire de 27 m ; 37 pièces d'or, 3 flans et 2 petits lingots, datés vers 610–635 ; boucle faite de plus de 400 g d'or ; sol acide, « un vide en forme d'homme » parmi les trésors",
+  "British Museum, fiche du casque (1939,1010.93) — nombreux fragments ; reconstitution par Herbert Maryon (1946) puis Nigel Williams (1971)",
+  "Current Archaeology, « Sutton Hoo: field of kings » — navire de 27 m traîné sur environ un mille depuis la Deben ; fouilles du 8 mai au 30 juillet 1939 ; 37 pièces mérovingiennes ; casque écrasé par l'effondrement de la chambre ; boucle de plus de 400 g ; Raedwald candidat favori",
+  "National Geographic History (2017), « The ghostly treasure ship of Sutton Hoo » — Edith Pretty, Basil Brown archéologue autodidacte ; empreinte du navire ; aucun corps ; Raedwald, roi d'East Anglia mort en 624 ; trésor caché pendant la guerre dans des tunnels ferroviaires de Londres",
+  "The Art Newspaper (4 août 2026), « Reconstruction of legendary Sutton Hoo ship takes shape » — réplique pour 40 rameurs bénévoles, mise à l'eau prévue en mai 2027",
+  "DigVentures (2021), « 16 brilliant discoveries from the Sutton Hoo ship burial » — boucle de 412,7 g ; milliers de rivets"
+ ],
+ "legende": "En 1939, sous une colline anglaise, on découvre un navire de 27 mètres… sans un seul morceau de bois, et une tombe royale… sans corps. ⚓\n\nSources : British Museum, Current Archaeology, National Geographic History (2017), The Art Newspaper (2026).\n🎙️ Voix générée par IA.\n\n#noxscience #suttonhoo #archeologie #histoire #mystere"
+}
