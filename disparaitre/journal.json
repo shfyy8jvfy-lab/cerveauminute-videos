@@ -560,10 +560,16 @@
       "fichier": "videos/ep80_chytride.mp4",
       "date": "2026-12-11",
       "media_id": "18118933865145002"
+    },
+    {
+      "numero": 81,
+      "sujet": "La fin du pétrole (et si on manquait d'énergie ?)",
+      "fichier": "videos/ep81_fin_petrole.mp4",
+      "date": "2026-12-11",
+      "media_id": "18051849809637732"
     }
   ],
   "banque_sujets": [
-    "La fin du pétrole (et si on manquait d'énergie ?)",
     "Mythe : le soleil qui s'éteint d'un coup"
   ]
 }
