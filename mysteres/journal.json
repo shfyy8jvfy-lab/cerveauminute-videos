@@ -59,10 +59,10 @@
   "La grotte Chauvet : des peintures de plus de 30 000 ans",
   "Le bruit « Bloop » de 1997 dans le Pacifique",
   "Les cercles de fées de Namibie",
-  "Le sous-marin H. L. Hunley, disparu en 1864 avec tout son équipage"
+  "Le sous-marin H. L. Hunley, disparu en 1864 avec tout son équipage",
+  "Le bateau de Sutton Hoo : un navire fantôme sous une colline anglaise"
  ],
  "banque_sujets": [
-  "Le bateau de Sutton Hoo : un navire fantôme sous une colline anglaise",
   "Le pain de Pompéi carbonisé, encore estampillé 2 000 ans plus tard",
   "La météorite de Hoba, la plus grosse jamais trouvée, jamais déplacée",
   "La porte du Soleil de Tiwanaku et ses blocs en H usinés",
@@ -332,6 +332,14 @@
    "date": "2026-12-10",
    "legende": "En 1864, ce sous-marin a coulé un navire de guerre… puis a disparu. 136 ans plus tard, ses 8 hommes étaient toujours assis à leur poste. ⚓\n\nSources : PLOS ONE (Lance et al., 2017), Naval History and Heritage Command, American Battlefield Trust, HISTORY.com.\n🎙️ Voix générée par IA.\n\n#noxscience #hunley #sousmarin #histoire #mystere",
    "video": "https://raw.githubusercontent.com/shfyy8jvfy-lab/cerveauminute-videos/main/mysteres/videos/ep33_hunley.mp4"
+  },
+  {
+   "n": 34,
+   "sujet": "Le navire fantôme de Sutton Hoo",
+   "dossier": "episodes/ep34_sutton_hoo",
+   "date": "2026-12-11",
+   "legende": "En 1939, sous une colline anglaise, on découvre un navire de 27 mètres… sans un seul morceau de bois, et une tombe royale… sans corps. ⚓\n\nSources : British Museum, Current Archaeology, National Geographic History (2017), The Art Newspaper (2026).\n🎙️ Voix générée par IA.\n\n#noxscience #suttonhoo #archeologie #histoire #mystere",
+   "video": "https://raw.githubusercontent.com/shfyy8jvfy-lab/cerveauminute-videos/main/mysteres/videos/ep34_sutton_hoo.mp4"
   }
  ],
  "musique": "aucune musique de fond (demande d'Arno, 7 nov. 2026)"
