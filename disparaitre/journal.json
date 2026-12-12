@@ -567,9 +567,14 @@
       "fichier": "videos/ep81_fin_petrole.mp4",
       "date": "2026-12-11",
       "media_id": "18051849809637732"
+    },
+    {
+      "numero": 82,
+      "sujet": "Mythe : le soleil qui s'éteint d'un coup",
+      "fichier": "videos/ep82_soleil_eteint.mp4",
+      "date": "2026-12-12",
+      "media_id": "18655916452055909"
     }
   ],
-  "banque_sujets": [
-    "Mythe : le soleil qui s'éteint d'un coup"
-  ]
+  "banque_sujets": []
 }
