@@ -574,7 +574,24 @@
       "fichier": "videos/ep82_soleil_eteint.mp4",
       "date": "2026-12-12",
       "media_id": "18655916452055909"
+    },
+    {
+      "numero": 83,
+      "sujet": "Mythe : l'astéroïde 2024 YR4 qui devait frapper la Terre en 2032",
+      "fichier": "videos/ep83_asteroide_2024yr4.mp4",
+      "date": "2026-12-12",
+      "media_id": "18225488989342500"
     }
   ],
-  "banque_sujets": []
+  "banque_sujets": [
+    "L'acidification des océans",
+    "La Grande Oxydation : quand l'oxygène a empoisonné la Terre (il y a 2,4 milliards d'années)",
+    "Mythe : HAARP qui contrôlerait la météo",
+    "Le champignon Candida auris (et les champignons qui s'habituent à la chaleur)",
+    "L'étoile Gliese 710 qui frôlera le système solaire dans 1,3 million d'années",
+    "Mythe : la Terre qui perd sa gravité",
+    "Les Champs Phlégréens, le super-volcan sous Naples",
+    "La géo-ingénierie qui tourne mal (le « choc de terminaison »)",
+    "La peste noire (1347) : quand un tiers de l'Europe a disparu"
+  ]
 }
