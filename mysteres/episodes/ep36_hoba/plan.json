@@ -1,0 +1,244 @@
+{
+ "sentences": [
+  {
+   "text": "Soixante tonnes de fer sont tombées du ciel. Et depuis, personne n'a jamais pu les déplacer.",
+   "shots": [
+    [
+     "hook_fall",
+     0.55
+    ],
+    [
+     "hook_slab",
+     0.45
+    ]
+   ],
+   "callouts": [
+    [
+     "60 TONNES",
+     0.2
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "En 1920, en Namibie, près de Grootfontein, le fermier Jacobus Brits laboure son champ derrière un bœuf.",
+   "shots": [
+    [
+     "namibia",
+     0.45
+    ],
+    [
+     "plough",
+     0.55
+    ]
+   ],
+   "callouts": [
+    [
+     "1920",
+     0.05
+    ],
+    [
+     "NAMIBIE",
+     0.2
+    ],
+    [
+     "FERME HOBA WEST",
+     0.65
+    ]
+   ]
+  },
+  {
+   "text": "Soudain, un crissement de métal. La charrue s'arrête net.",
+   "shots": [
+    [
+     "plough_hit",
+     1.0
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Sous la terre, une dalle de métal sombre. Deux mètres soixante-dix de côté. Presque un mètre d'épaisseur.",
+   "shots": [
+    [
+     "slab_reveal",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "2,7 × 2,7 M",
+     0.5
+    ],
+    [
+     "≈ 0,9 M",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "C'est la météorite de Hoba. La plus grosse jamais découverte sur Terre.",
+   "shots": [
+    [
+     "record",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "HOBA",
+     0.3
+    ],
+    [
+     "LA PLUS GROSSE",
+     0.75
+    ]
+   ],
+   "jeu": "intense, deep"
+  },
+  {
+   "text": "Quatre-vingt-quatre pour cent de fer, seize pour cent de nickel, et des traces de cobalt.",
+   "shots": [
+    [
+     "alloy",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "84 % FER",
+     0.2
+    ],
+    [
+     "16 % NICKEL",
+     0.55
+    ],
+    [
+     "COBALT",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Un métal qui viendrait du cœur d'un astéroïde ancien, brisé dans l'espace.",
+   "shots": [
+    [
+     "core",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "NOYAU D'ASTÉROÏDE",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Elle serait tombée il y a moins de quatre-vingt mille ans. Et pourtant, autour d'elle, aucun cratère.",
+   "shots": [
+    [
+     "no_crater",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "< 80 000 ANS",
+     0.3
+    ],
+    [
+     "AUCUN CRATÈRE",
+     0.85
+    ]
+   ],
+   "jeu": "dramatic pause, low"
+  },
+  {
+   "text": "L'hypothèse : sa forme plate et l'atmosphère l'auraient freinée, de plus de dix kilomètres par seconde à moins de trois.",
+   "shots": [
+    [
+     "braking",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "> 10 KM/S",
+     0.65
+    ],
+    [
+     "< 3 KM/S",
+     0.92
+    ]
+   ]
+  },
+  {
+   "text": "Elle a touché le sol sans se briser. Puis la terre l'a recouverte.",
+   "shots": [
+    [
+     "buried",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Depuis sa découverte, des visiteurs en ont arraché des morceaux. Un éclat de moins de trois kilos, coupé en 1968, s'est vendu près de soixante mille dollars.",
+   "shots": [
+    [
+     "chips",
+     0.45
+    ],
+    [
+     "auction",
+     0.55
+    ]
+   ],
+   "callouts": [
+    [
+     "1968",
+     0.6
+    ],
+    [
+     "≈ 59 000 $",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Classée monument national en 1955, elle n'est épargnée qu'en 1987, quand le site est offert à l'État.",
+   "shots": [
+    [
+     "monument",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "1955",
+     0.3
+    ],
+    [
+     "1987",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Soixante tonnes venues de l'espace. Elle repose toujours là où elle est tombée. Personne ne l'a vue arriver. Et le ciel garde son secret.",
+   "shots": [
+    [
+     "final",
+     1.0
+    ]
+   ],
+   "jeu": "slow, solemn, deep"
+  }
+ ],
+ "sources": [
+  "Wikipedia, « Hoba meteorite » (d'après Meteoritical Bulletin Database ; Spencer & Hey, Mineralogical Magazine, 1932 ; Voigt, National Monuments in Namibia, 2004 ; Spargo, MNASSA, 2008) — découverte en 1920 par Jacobus Hermanus Brits en labourant avec un bœuf, ferme Hoba West près de Grootfontein ; plus de 60 t ; 2,7 × 2,7 × 0,9 m ; ≈ 84 % fer, 16 % nickel, traces de cobalt, ataxite IVB ; tombée il y a moins de 80 000 ans ; pas de cratère, freinée de plus de 10 km/s à ≈ 2,75 km/s ; monument national le 15 mars 1955 ; site donné à l'État en 1987, fin du vandalisme ; fragment de 2,8 kg coupé en 1968 vendu 59 062 $ chez Bonhams le 7 déc. 2021",
+  "Geology.com, « Largest meteorite » — ≈ 66 t, tabulaire, 84 % fer / 16 % nickel, pas de cratère (forme plate), jamais déplacée, monument national",
+  "Futura-Sciences (2026), « In 1920 a Namibian farmer's plough hit 60 tons of buried iron… » — découverte à la charrue, groupe IVB (intérieur différencié d'un corps parent), monument national 1955, fragment de 1968 vendu ≈ 60 000 $"
+ ],
+ "legende": "60 tonnes de fer tombées du ciel… et personne n'a jamais pu les déplacer. ☄️\n\nSources : Meteoritical Bulletin, Mineralogical Magazine (1932), Geology.com, Futura-Sciences (2026).\n🎙️ Voix générée par IA.\n\n#noxscience #meteorite #namibie #espace #mystere"
+}
