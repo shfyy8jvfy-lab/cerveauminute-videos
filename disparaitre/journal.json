@@ -581,10 +581,16 @@
       "fichier": "videos/ep83_asteroide_2024yr4.mp4",
       "date": "2026-12-12",
       "media_id": "18225488989342500"
+    },
+    {
+      "numero": 84,
+      "sujet": "L'acidification des océans",
+      "fichier": "videos/ep84_acidification_oceans.mp4",
+      "date": "2026-12-13",
+      "media_id": "18166745818498724"
     }
   ],
   "banque_sujets": [
-    "L'acidification des océans",
     "La Grande Oxydation : quand l'oxygène a empoisonné la Terre (il y a 2,4 milliards d'années)",
     "Mythe : HAARP qui contrôlerait la météo",
     "Le champignon Candida auris (et les champignons qui s'habituent à la chaleur)",
