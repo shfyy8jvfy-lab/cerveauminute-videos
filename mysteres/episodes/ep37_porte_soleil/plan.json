@@ -1,0 +1,305 @@
+{
+ "sentences": [
+  {
+   "text": "Une porte de dix tonnes, taillée dans un seul bloc de pierre. Et personne ne sait où elle se dressait.",
+   "shots": [
+    [
+     "hook_gate",
+     0.6
+    ],
+    [
+     "hook_question",
+     0.4
+    ]
+   ],
+   "callouts": [
+    [
+     "10 TONNES",
+     0.2
+    ],
+    [
+     "UN SEUL BLOC",
+     0.45
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "Bolivie, à trois mille huit cent cinquante mètres d'altitude, près du lac Titicaca. Tiwanaku y a prospéré de l'an 500 à l'an 900.",
+   "shots": [
+    [
+     "titicaca",
+     0.5
+    ],
+    [
+     "altiplano",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "BOLIVIE",
+     0.03
+    ],
+    [
+     "3 850 M",
+     0.2
+    ],
+    [
+     "TIWANAKU",
+     0.62
+    ],
+    [
+     "500 – 900",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Au dix-neuvième siècle, on la retrouve couchée au sol, fendue d'une large fissure.",
+   "shots": [
+    [
+     "gate_fallen",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "XIXᵉ SIÈCLE",
+     0.1
+    ],
+    [
+     "FISSURÉE",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Sur sa façade, un dieu couronné de vingt-quatre rayons. Autour de lui, quarante-huit figures, à tête d'homme ou d'oiseau.",
+   "shots": [
+    [
+     "frieze_god",
+     0.5
+    ],
+    [
+     "frieze_rows",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "24 RAYONS",
+     0.3
+    ],
+    [
+     "48 FIGURES",
+     0.72
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Certains y lisent un calendrier agricole.",
+   "shots": [
+    [
+     "calendar",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "CALENDRIER ?",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Mais le plus troublant est juste à côté : Pumapunku.",
+   "shots": [
+    [
+     "puma_site",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "PUMAPUNKU",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Des blocs d'andésite en forme de H, d'environ six cents kilos. Beaucoup sont des copies parfaites, en version gauche et droite.",
+   "shots": [
+    [
+     "hblock",
+     0.45
+    ],
+    [
+     "hblock_twins",
+     0.55
+    ]
+   ],
+   "callouts": [
+    [
+     "≈ 600 KG",
+     0.3
+    ],
+    [
+     "COPIES PARFAITES",
+     0.65
+    ],
+    [
+     "GAUCHE / DROITE",
+     0.92
+    ]
+   ]
+  },
+  {
+   "text": "Mesurés au millimètre près, ils pourraient s'échanger les uns contre les autres.",
+   "shots": [
+    [
+     "precision",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "± 1 MM",
+     0.35
+    ],
+    [
+     "INTERCHANGEABLES",
+     0.85
+    ]
+   ]
+  },
+  {
+   "text": "Pour les relier, du métal en fusion a été coulé dans des encoches taillées dans la pierre : cuivre, arsenic et nickel.",
+   "shots": [
+    [
+     "cramp_pour",
+     0.65
+    ],
+    [
+     "cramp_close",
+     0.35
+    ]
+   ],
+   "callouts": [
+    [
+     "MÉTAL EN FUSION",
+     0.3
+    ],
+    [
+     "CUIVRE-ARSENIC-NICKEL",
+     0.85
+    ]
+   ],
+   "jeu": "intense, deep"
+  },
+  {
+   "text": "L'andésite venait de quatre-vingt-dix kilomètres, de l'autre côté du lac. Une dalle de grès dépasse quatre-vingts tonnes.",
+   "shots": [
+    [
+     "lake_route",
+     0.6
+    ],
+    [
+     "big_slab",
+     0.4
+    ]
+   ],
+   "callouts": [
+    [
+     "COPACABANA",
+     0.1
+    ],
+    [
+     "90 KM",
+     0.2
+    ],
+    [
+     "> 80 TONNES",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Leurs outils de finition ? Jamais clairement identifiés.",
+   "shots": [
+    [
+     "tools",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "OUTILS INCONNUS",
+     0.75
+    ]
+   ],
+   "jeu": "dramatic pause, low"
+  },
+  {
+   "text": "Cinq cents ans de pillages ont tout renversé. Aucun des quelque cent cinquante blocs n'est resté en place.",
+   "shots": [
+    [
+     "scatter",
+     1.0
+    ]
+   ],
+   "callouts": [
+    [
+     "500 ANS",
+     0.1
+    ],
+    [
+     "≈ 150 BLOCS",
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "En 2018, des chercheurs de Berkeley les ont imprimés en 3D pour remonter le temple comme un puzzle.",
+   "shots": [
+    [
+     "printer",
+     0.6
+    ],
+    [
+     "puzzle",
+     0.4
+    ]
+   ],
+   "callouts": [
+    [
+     "2018",
+     0.05
+    ],
+    [
+     "IMPRESSION 3D",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Un temple en kit, jamais achevé. Une porte qui attend toujours sa place. Et un message que personne n'a su lire.",
+   "shots": [
+    [
+     "final",
+     1.0
+    ]
+   ],
+   "jeu": "slow, solemn, deep"
+  }
+ ],
+ "sources": [
+  "UNESCO, « Tiwanaku : centre spirituel et politique de la culture Tiwanaku » (inscrit en 2000) — 3 850 m d'altitude, au sud du lac Titicaca ; apogée vers 500–900 ; porte du Soleil taillée dans une seule dalle d'andésite, frise interprétée comme un calendrier agricole",
+  "Wikipedia, « Gate of the Sun » — ≈ 3 m × 4 m, ≈ 10 t ; retrouvée couchée et fissurée au milieu du XIXe siècle ; probablement pas à son emplacement d'origine ; figure centrale aux bâtons, 24 rayons ; 48 figures (32 à tête humaine, 16 à tête d'oiseau)",
+  "Vranich A., « Reconstructing ancient architecture at Tiwanaku, Bolivia: the potential and promise of 3D printing », Heritage Science 6:65 (2018) — blocs en H 97 × 99 × 55 cm, ≈ 600 kg ; « beaucoup de blocs sont des répliques parfaites, avec versions gauche et droite » ; ≈ 150 blocs, aucun en place après 500 ans de pillage ; 140 pièces d'andésite + 17 dalles de grès imprimées à 4 % ; Smithsonian Magazine et EurekAlert (UC Berkeley, déc. 2018)",
+  "Protzen J.-P. & Nair S., « Who Taught the Inca Stonemasons Their Skills? », Journal of the Society of Architectural Historians 56(2), 1997 — mesures à ±1 mm, blocs échangeables ; agrafes métalliques coulées directement dans les encoches (fouilles de 1989) ; outils de finition non identifiés",
+  "Lechtman H., « Architectural cramps at Tiwanaku: copper-arsenic-nickel bronze » (1998) ; Wikipedia « Pumapunku » — agrafes en I coulées en place ; andésite de la péninsule de Copacabana (≈ 90 km, de l'autre côté du lac) ; dalles de grès de plus de 80 t (83 à 131 t selon les estimations) ; site jamais achevé"
+ ],
+ "legende": "Une porte de 10 tonnes taillée dans un seul bloc… et personne ne sait où elle se dressait. 🗿\n\nSources : UNESCO, Heritage Science (Vranich, 2018), Journal of the Society of Architectural Historians (Protzen & Nair, 1997), Lechtman (1998).\n🎙️ Voix générée par IA.\n\n#noxscience #tiwanaku #bolivie #archeologie #mystere"
+}
