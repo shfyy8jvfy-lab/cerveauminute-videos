@@ -616,10 +616,16 @@
       "fichier": "videos/ep88_gliese_710.mp4",
       "date": "2026-12-15",
       "media_id": "18672133099004490"
+    },
+    {
+      "numero": 89,
+      "sujet": "Mythe : la Terre qui perd sa gravité",
+      "fichier": "videos/ep89_terre_sans_gravite.mp4",
+      "date": "2026-12-15",
+      "media_id": "17901031290415756"
     }
   ],
   "banque_sujets": [
-    "Mythe : la Terre qui perd sa gravité",
     "Les Champs Phlégréens, le super-volcan sous Naples",
     "La géo-ingénierie qui tourne mal (le « choc de terminaison »)",
     "La peste noire (1347) : quand un tiers de l'Europe a disparu"
