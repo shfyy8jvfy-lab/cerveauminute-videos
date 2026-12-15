@@ -63,10 +63,10 @@
   "Le bateau de Sutton Hoo : un navire fantôme sous une colline anglaise",
   "Le pain de Pompéi carbonisé, encore estampillé 2 000 ans plus tard",
   "La météorite de Hoba, la plus grosse jamais trouvée, jamais déplacée",
-  "La porte du Soleil de Tiwanaku et ses blocs en H usinés"
+  "La porte du Soleil de Tiwanaku et ses blocs en H usinés",
+  "Le Titanic retrouvé en 1985 : 3 800 m de fond et les bactéries qui le dévorent"
  ],
  "banque_sujets": [
-  "Le Titanic retrouvé en 1985 : 3 800 m de fond et les bactéries qui le dévorent",
   "La grotte de Naica et ses cristaux géants de 11 mètres",
   "La momie de Ramsès II et son passeport égyptien (1976)",
   "Le lac Natron qui pétrifie les oiseaux (Tanzanie)",
@@ -364,6 +364,14 @@
    "date": "2026-12-14",
    "legende": "Une porte de 10 tonnes taillée dans un seul bloc… et personne ne sait où elle se dressait. 🗿\n\nSources : UNESCO, Heritage Science (Vranich, 2018), Journal of the Society of Architectural Historians (Protzen & Nair, 1997), Lechtman (1998).\n🎙️ Voix générée par IA.\n\n#noxscience #tiwanaku #bolivie #archeologie #mystere",
    "video": "https://raw.githubusercontent.com/shfyy8jvfy-lab/cerveauminute-videos/main/mysteres/videos/ep37_porte_soleil.mp4"
+  },
+  {
+   "n": 38,
+   "sujet": "Le Titanic retrouvé en 1985 et les bactéries qui le dévorent",
+   "dossier": "episodes/ep38_titanic",
+   "date": "2026-12-15",
+   "legende": "Au fond de l'Atlantique, quelque chose dévore le Titanic… et sa découverte cachait une mission secrète. 🚢\n\nSources : National Geographic, Woods Hole Oceanographic Institution, International Journal of Systematic and Evolutionary Microbiology (2010), NPR (2012), Live Science (2019), CBS News (2024).\n🎙️ Voix générée par IA.\n\n#noxscience #titanic #ocean #mystere #histoire",
+   "video": "https://raw.githubusercontent.com/shfyy8jvfy-lab/cerveauminute-videos/main/mysteres/videos/ep38_titanic.mp4"
   }
  ],
  "musique": "aucune musique de fond (demande d'Arno, 7 nov. 2026)"
