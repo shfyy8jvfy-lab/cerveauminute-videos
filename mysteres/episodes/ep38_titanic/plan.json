@@ -1,0 +1,243 @@
+{
+ "sentences": [
+  {
+   "text": "Au fond de l'Atlantique, quelque chose dévore le Titanic. Et ceux qui l'ont retrouvé menaient, en secret, une tout autre mission.",
+   "shots": [
+    [
+     "hook_wreck",
+     0.55
+    ],
+    [
+     "hook_secret",
+     0.45
+    ]
+   ],
+   "callouts": [
+    [
+     "MISSION SECRÈTE",
+     0.65
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "Premier septembre 1985, au large de Terre-Neuve. Un navire américain filme le fond de l'océan.",
+   "shots": [
+    [
+     "map_atl",
+     0.5
+    ],
+    [
+     "tow_sled",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "1ER SEPTEMBRE 1985",
+     0.05
+    ],
+    [
+     "TERRE-NEUVE",
+     0.45
+    ]
+   ]
+  },
+  {
+   "text": "Officiellement, Robert Ballard cherche le Titanic. En réalité, la marine l'a d'abord envoyé inspecter deux sous-marins nucléaires perdus.",
+   "shots": [
+    [
+     "two_subs",
+     1
+    ]
+   ],
+   "callouts": [
+    [
+     "THRESHER ET SCORPION",
+     0.6
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Il ne lui reste que douze jours. Alors il ne cherche pas l'épave, mais sa traînée de débris.",
+   "shots": [
+    [
+     "debris_trail",
+     1
+    ]
+   ],
+   "callouts": [
+    [
+     "12 JOURS",
+     0.08
+    ],
+    [
+     "UNE TRAÎNÉE DE DÉBRIS",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Soudain, à l'écran, une chaudière. Le Titanic est là, perdu depuis soixante-treize ans, à trois mille huit cents mètres de fond.",
+   "shots": [
+    [
+     "boiler",
+     0.5
+    ],
+    [
+     "depth_drop",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "UNE CHAUDIÈRE",
+     0.15
+    ],
+    [
+     "3 800 M DE FOND",
+     0.72
+    ]
+   ],
+   "jeu": "intense"
+  },
+  {
+   "text": "Il est brisé en deux. La proue et la poupe gisent à six cents mètres l'une de l'autre.",
+   "shots": [
+    [
+     "two_halves",
+     1
+    ]
+   ],
+   "callouts": [
+    [
+     "BRISÉ EN DEUX",
+     0.05
+    ],
+    [
+     "600 M",
+     0.45
+    ]
+   ]
+  },
+  {
+   "text": "En 1912, environ mille cinq cents personnes sont mortes ici. Il reste leurs chaussures. Le cuir a résisté. Les corps, eux, ont disparu.",
+   "shots": [
+    [
+     "sinking",
+     0.36
+    ],
+    [
+     "shoes",
+     0.64
+    ]
+   ],
+   "callouts": [
+    [
+     "≈ 1 500 MORTS",
+     0.12
+    ],
+    [
+     "LE CUIR A RÉSISTÉ",
+     0.65
+    ]
+   ],
+   "jeu": "slow, solemn"
+  },
+  {
+   "text": "Et maintenant, le navire s'efface. Sur sa coque pendent des stalactites de rouille, bâties par des bactéries. Certaines sont hautes comme un homme.",
+   "shots": [
+    [
+     "rusticles",
+     1
+    ]
+   ],
+   "callouts": [
+    [
+     "STALACTITES DE ROUILLE",
+     0.4
+    ]
+   ],
+   "jeu": "dramatic pause, low"
+  },
+  {
+   "text": "En 2010, on y identifie une espèce inconnue. On la baptise Halomonas titanicae.",
+   "shots": [
+    [
+     "bacteria",
+     1
+    ]
+   ],
+   "callouts": [
+    [
+     "ESPÈCE INCONNUE",
+     0.3
+    ],
+    [
+     "HALOMONAS TITANICAE",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "En 2019, la baignoire du capitaine a disparu. En 2024, un morceau de la rambarde de proue est tombé.",
+   "shots": [
+    [
+     "bathtub",
+     0.48
+    ],
+    [
+     "railing",
+     0.52
+    ]
+   ],
+   "callouts": [
+    [
+     "2019",
+     0.05
+    ],
+    [
+     "2024",
+     0.52
+    ]
+   ]
+  },
+  {
+   "text": "En 2012, une chercheuse donnait à l'épave vingt à trente ans.",
+   "shots": [
+    [
+     "countdown",
+     1
+    ]
+   ],
+   "callouts": [
+    [
+     "20 À 30 ANS",
+     0.6
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Personne ne sait combien de temps il lui reste. Mais en ce moment, dans le noir, quelque chose dévore le Titanic.",
+   "shots": [
+    [
+     "final_wreck",
+     1
+    ]
+   ],
+   "jeu": "slow, solemn"
+  }
+ ],
+ "sources": [
+  "National Geographic, « Titanic Was Found During Secret Cold War Navy Mission » — mission secrète sur les sous-marins nucléaires Thresher et Scorpion, 12 jours restants, idée de la traînée de débris",
+  "Woods Hole Oceanographic Institution (WHOI), « 1985 Discovery of RMS Titanic » et communiqué des 40 ans — 1er septembre 1985, chaudière identifiée juste après 1 h, navire Knorr, traîneau Argo, équipe franco-américaine avec l'IFREMER, environ 3 800 m, 73 ans au fond, plus de 1 500 morts",
+  "ScienceDaily / International Journal of Systematic and Evolutionary Microbiology (décembre 2010) — Halomonas titanicae, nouvelle espèce isolée d'une stalactite de rouille ; proue et poupe à environ 600 m l'une de l'autre, orientées en sens opposé ; 530 km au sud-est de Terre-Neuve",
+  "NPR, « The Strange Persistence of Shoes at Sea » (2012) — R. Ballard : corps et squelettes disparus, chaussures en cuir conservées",
+  "AFP / Phys.org (avril 2012) — Henrietta Mann : 20 à 30 ans ; 27 espèces de bactéries ; stalactites de rouille parfois hautes comme un homme",
+  "Live Science (2019) — plongées de 2019 : la baignoire du capitaine a disparu",
+  "CBS News (2024) — environ 4,5 m de rambarde de la proue tombés, expédition de l'été 2024"
+ ],
+ "legende": "Au fond de l'Atlantique, quelque chose dévore le Titanic… et sa découverte cachait une mission secrète. 🚢\n\nSources : National Geographic, Woods Hole Oceanographic Institution, International Journal of Systematic and Evolutionary Microbiology (2010), NPR (2012), Live Science (2019), CBS News (2024).\n🎙️ Voix générée par IA.\n\n#noxscience #titanic #ocean #mystere #histoire"
+}
