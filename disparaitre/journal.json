@@ -609,10 +609,16 @@
       "fichier": "videos/ep87_candida_auris.mp4",
       "date": "2026-12-14",
       "media_id": "17988503501901878"
+    },
+    {
+      "numero": 88,
+      "sujet": "L'étoile Gliese 710 qui frôlera le système solaire dans 1,3 million d'années",
+      "fichier": "videos/ep88_gliese_710.mp4",
+      "date": "2026-12-15",
+      "media_id": "18672133099004490"
     }
   ],
   "banque_sujets": [
-    "L'étoile Gliese 710 qui frôlera le système solaire dans 1,3 million d'années",
     "Mythe : la Terre qui perd sa gravité",
     "Les Champs Phlégréens, le super-volcan sous Naples",
     "La géo-ingénierie qui tourne mal (le « choc de terminaison »)",
