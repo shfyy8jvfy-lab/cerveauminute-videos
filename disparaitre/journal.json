@@ -630,10 +630,16 @@
       "fichier": "videos/ep90_champs_phlegreens.mp4",
       "date": "2026-12-16",
       "media_id": "18115588172222248"
+    },
+    {
+      "numero": 91,
+      "sujet": "La géo-ingénierie qui tourne mal (le « choc de terminaison »)",
+      "fichier": "videos/ep91_choc_terminaison.mp4",
+      "date": "2026-12-16",
+      "media_id": "17905076673610097"
     }
   ],
   "banque_sujets": [
-    "La géo-ingénierie qui tourne mal (le « choc de terminaison »)",
     "La peste noire (1347) : quand un tiers de l'Europe a disparu"
   ]
 }
