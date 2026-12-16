@@ -64,14 +64,24 @@
   "Le pain de Pompéi carbonisé, encore estampillé 2 000 ans plus tard",
   "La météorite de Hoba, la plus grosse jamais trouvée, jamais déplacée",
   "La porte du Soleil de Tiwanaku et ses blocs en H usinés",
-  "Le Titanic retrouvé en 1985 : 3 800 m de fond et les bactéries qui le dévorent"
+  "Le Titanic retrouvé en 1985 : 3 800 m de fond et les bactéries qui le dévorent",
+  "La grotte de Naica et ses cristaux géants de 11 mètres"
  ],
  "banque_sujets": [
-  "La grotte de Naica et ses cristaux géants de 11 mètres",
   "La momie de Ramsès II et son passeport égyptien (1976)",
   "Le lac Natron qui pétrifie les oiseaux (Tanzanie)",
   "Les pyramides de Méroé au Soudan, plus nombreuses que celles d'Égypte",
-  "L'épave du Vasa, le navire royal qui coula au bout de 1 300 mètres (1628)"
+  "L'épave du Vasa, le navire royal qui coula au bout de 1 300 mètres (1628)",
+  "L'armée de terre cuite : des milliers de soldats aux visages différents, autrefois peints",
+  "Ötzi, l'homme des glaces : un meurtre vieux de 5 300 ans (et ses tatouages)",
+  "Le disque de Nebra, la plus ancienne représentation concrète du ciel connue",
+  "Les papyrus carbonisés d'Herculanum lus par IA (Vesuvius Challenge)",
+  "La grotte de Movile (Roumanie), un écosystème isolé depuis des millions d'années",
+  "Les sursauts radio rapides (FRB), des éclairs de quelques millisecondes venus d'autres galaxies",
+  "Le linéaire A, l'écriture minoenne toujours indéchiffrée",
+  "Les sphères de pierre du Costa Rica (delta du Diquís)",
+  "Le réseau de Nan Madol, la cité bâtie sur un récif du Pacifique",
+  "Les chutes de sang d'Antarctique (Blood Falls, glacier Taylor)"
  ],
  "dernier_echec": null,
  "mode": "semi-automatique : la tâche prépare la vidéo (sans musique + version orgue) et notifie Arno, qui publie lui-même avec un son Instagram",

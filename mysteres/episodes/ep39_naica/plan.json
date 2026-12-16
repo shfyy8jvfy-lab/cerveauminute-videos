@@ -1,0 +1,218 @@
+{
+ "sentences": [
+  {
+   "text": "Sous une montagne du Mexique se cachent des cristaux longs comme un autobus. Mais si vous restez trop longtemps, cette grotte vous tue.",
+   "shots": [
+    [
+     "hook_cave",
+     0.55
+    ],
+    [
+     "hook_heat",
+     0.45
+    ]
+   ],
+   "callouts": [
+    [
+     "LONGS COMME UN BUS",
+     0.32
+    ]
+   ],
+   "jeu": "slow, commanding, deep voice"
+  },
+  {
+   "text": "Avril 2000, mine de Naica. À près de trois cents mètres sous terre, deux mineurs percent une nouvelle galerie.",
+   "shots": [
+    [
+     "mountain",
+     0.55
+    ],
+    [
+     "drill",
+     0.45
+    ]
+   ],
+   "callouts": [
+    [
+     "NAICA, MEXIQUE",
+     0.08
+    ],
+    [
+     "≈ 300 M SOUS TERRE",
+     0.45
+    ]
+   ]
+  },
+  {
+   "text": "Derrière la roche, une forêt de cristal. Des poutres de gypse translucides. Jusqu'à onze mètres de long, et un mètre d'épaisseur.",
+   "shots": [
+    [
+     "forest",
+     0.5
+    ],
+    [
+     "beam_scale",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "11 MÈTRES",
+     0.6
+    ]
+   ],
+   "jeu": "intense"
+  },
+  {
+   "text": "Mais l'air est un piège. Près de cinquante degrés, et plus de quatre-vingt-dix pour cent d'humidité. Sans protection, on ne tient qu'une dizaine de minutes.",
+   "shots": [
+    [
+     "heat",
+     0.6
+    ],
+    [
+     "clock",
+     0.4
+    ]
+   ],
+   "callouts": [
+    [
+     "≈ 50 °C",
+     0.2
+    ],
+    [
+     "10 MINUTES",
+     0.8
+    ]
+   ],
+   "jeu": "lower, mysterious"
+  },
+  {
+   "text": "Alors les chercheurs y entrent avec des combinaisons remplies de glace.",
+   "shots": [
+    [
+     "suit",
+     1
+    ]
+   ],
+   "callouts": [
+    [
+     "COMBINAISON DE GLACE",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "Le secret de ces géants ? L'eau. La grotte était noyée, chauffée par le magma, et sa température n'a presque pas bougé pendant des centaines de milliers d'années.",
+   "shots": [
+    [
+     "flooded",
+     1
+    ]
+   ],
+   "callouts": [
+    [
+     "GROTTE NOYÉE",
+     0.25
+    ]
+   ],
+   "jeu": "slow, solemn"
+  },
+  {
+   "text": "En laboratoire, on a mesuré leur croissance. En un siècle, moins que l'épaisseur d'un cheveu. Les plus épais auraient mis près d'un million d'années.",
+   "shots": [
+    [
+     "lattice",
+     0.28
+    ],
+    [
+     "hair",
+     0.34
+    ],
+    [
+     "million",
+     0.38
+    ]
+   ],
+   "callouts": [
+    [
+     "MOINS QU'UN CHEVEU",
+     0.4
+    ],
+    [
+     "1 MILLION D'ANNÉES",
+     0.75
+    ]
+   ],
+   "jeu": "dramatic pause, low"
+  },
+  {
+   "text": "En 2017, une équipe annonce avoir réveillé des microbes piégés dans ces cristaux. Ils y dormaient depuis au moins dix mille ans, selon elle. D'autres restent sceptiques.",
+   "shots": [
+    [
+     "inclusion",
+     0.5
+    ],
+    [
+     "microbes",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "MICROBES RÉVEILLÉS",
+     0.22
+    ],
+    [
+     "10 000 ANS",
+     0.55
+    ]
+   ]
+  },
+  {
+   "text": "Si l'on a pu entrer, c'est que la mine pompait l'eau. Vers 2015, une fuite déborde les pompes. L'eau remonte.",
+   "shots": [
+    [
+     "pump",
+     0.5
+    ],
+    [
+     "rising",
+     0.5
+    ]
+   ],
+   "callouts": [
+    [
+     "VERS 2015",
+     0.48
+    ]
+   ],
+   "jeu": "intense"
+  },
+  {
+   "text": "A-t-elle déjà repris la grotte ? Les sources se contredisent. Dans le noir, les géants attendent peut-être de pousser à nouveau. Sous une montagne du Mexique.",
+   "shots": [
+    [
+     "final_water",
+     0.6
+    ],
+    [
+     "final_mountain",
+     0.4
+    ]
+   ],
+   "callouts": [],
+   "jeu": "slow, solemn"
+  }
+ ],
+ "sources": [
+  "National Geographic, « Giant Crystal Cave's Mystery Solved » (2007) — découverte en 2000 par deux mineurs, ≈ 300 m de profondeur, grotte de 10 × 30 m, poutres de gypse jusqu'à 11 m, température restée stable « plusieurs centaines de milliers d'années », magma, pompage",
+  "García-Ruiz et al., Geology (2007) — mécanisme de formation (via National Geographic)",
+  "Van Driessche et al., PNAS (2011) — 1,4 × 10⁻⁵ nm/s à 55 °C (≈ 0,04 mm par siècle) ; ≈ 0,99 ± 0,26 million d'années pour 1 m d'épaisseur ; 11 m de long, 1 m d'épaisseur",
+  "PMC6311688 (2018) — 290 m de profondeur, ≈ 50 °C, humidité > 90 %, visites limitées à 10-15 min, fuite vers 2015 plus rapide que les pompes ; l'eau n'aurait pas atteint la grotte",
+  "CBS News / Live Science (2017) — combinaisons garnies de glace, 45-50 °C, 90-100 % d'humidité, microbes de 10 000 à 50 000 ans (P. Boston, AAAS)",
+  "National Geographic (2017) — microbes annoncés à l'AAAS, non relus par des pairs, scepticisme de P. López-García ; grotte décrite comme de nouveau inondée",
+  "Wikipédia « Cave of the Crystals » — avril 2000, une dizaine de minutes sans protection"
+ ],
+ "legende": "Sous une montagne du Mexique, des cristaux de 11 mètres… dans une grotte où l'on ne tient qu'une dizaine de minutes sans protection. 💎\n\nSources : Geology (2007), PNAS (2011), National Geographic (2007, 2017), CBS News (2017).\n🎙️ Voix générée par IA.\n\n#noxscience #naica #cristaux #mystere #geologie"
+}
