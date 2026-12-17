@@ -637,9 +637,14 @@
       "fichier": "videos/ep91_choc_terminaison.mp4",
       "date": "2026-12-16",
       "media_id": "17905076673610097"
+    },
+    {
+      "numero": 92,
+      "sujet": "La peste noire (1347) : quand un tiers de l'Europe a disparu",
+      "fichier": "videos/ep92_peste_noire.mp4",
+      "date": "2026-12-17",
+      "media_id": "17960390484032701"
     }
   ],
-  "banque_sujets": [
-    "La peste noire (1347) : quand un tiers de l'Europe a disparu"
-  ]
+  "banque_sujets": []
 }
